@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T00:00:00+08:00",
+  "updated_at": "2026-12-17T16:00:00+08:00",
   "config": {
     "batch_size_words": 15,
-    "current_batch": 1
+    "current_batch": 2
   },
   "words": {
     "abandon": {
@@ -1025,12 +1025,14 @@
       "qids": []
     },
     "alleviate": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-17",
+      "qids": [
+        7
+      ]
     },
     "alley": {
       "status": "new",
@@ -6021,12 +6023,14 @@
       "qids": []
     },
     "compliance": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-17",
+      "qids": [
+        10
+      ]
     },
     "complicate": {
       "status": "new",
@@ -6429,12 +6433,14 @@
       "qids": []
     },
     "congestion": {
-      "status": "new",
-      "asked": 0,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 1,
+      "correct": 1,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-17",
+      "qids": [
+        9
+      ]
     },
     "congratulate": {
       "status": "new",
@@ -7525,12 +7531,14 @@
       "qids": []
     },
     "credible": {
-      "status": "new",
-      "asked": 0,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 1,
+      "correct": 1,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-17",
+      "qids": [
+        12
+      ]
     },
     "creep": {
       "status": "new",
@@ -8837,12 +8845,14 @@
       "qids": []
     },
     "deteriorate": {
-      "status": "new",
-      "asked": 0,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 1,
+      "correct": 1,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-17",
+      "qids": [
+        11
+      ]
     },
     "deterioration": {
       "status": "new",
@@ -16695,12 +16705,14 @@
       "qids": []
     },
     "infrastructure": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-17",
+      "qids": [
+        8
+      ]
     },
     "infringe": {
       "status": "new",
@@ -20211,12 +20223,14 @@
       "qids": []
     },
     "mitigate": {
-      "status": "new",
-      "asked": 0,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 1,
+      "correct": 1,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-17",
+      "qids": [
+        13
+      ]
     },
     "mixture": {
       "status": "new",
@@ -24363,12 +24377,14 @@
       "qids": []
     },
     "prosperity": {
-      "status": "new",
-      "asked": 0,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 1,
+      "correct": 1,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-17",
+      "qids": [
+        15
+      ]
     },
     "prosperous": {
       "status": "new",
@@ -32979,12 +32995,14 @@
       "qids": []
     },
     "vulnerable": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-17",
+      "qids": [
+        14
+      ]
     },
     "wage": {
       "status": "new",
@@ -33558,14 +33576,23 @@
   "batches": [
     {
       "id": 1,
-      "status": "open",
+      "status": "closed",
       "qids": [
         1,
         2,
         3,
         4,
         5,
-        6
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
       ],
       "words": [
         "adorable",
@@ -33573,8 +33600,23 @@
         "malware",
         "glacier",
         "brazen",
-        "intrigued"
+        "intrigued",
+        "alleviate",
+        "infrastructure",
+        "congestion",
+        "compliance",
+        "deteriorate",
+        "credible",
+        "mitigate",
+        "vulnerable",
+        "prosperity"
       ]
+    },
+    {
+      "id": 2,
+      "status": "open",
+      "qids": [],
+      "words": []
     }
   ],
   "records": [
@@ -33671,6 +33713,150 @@
       "answer": "B",
       "chosen": "A",
       "correct": false,
+      "batch": 1,
+      "at": "2026-12-17"
+    },
+    {
+      "qid": 7,
+      "word": "alleviate",
+      "stem": "The new medicine did little to ______ the pain, so the doctor changed the dose.",
+      "options": {
+        "A": "abolish",
+        "B": "accumulate",
+        "C": "announce",
+        "D": "alleviate"
+      },
+      "answer": "D",
+      "chosen": "B",
+      "correct": false,
+      "batch": 1,
+      "at": "2026-12-17"
+    },
+    {
+      "qid": 8,
+      "word": "infrastructure",
+      "stem": "The city spent billions upgrading its ______, including roads, bridges and water pipes.",
+      "options": {
+        "A": "ingredient",
+        "B": "contradiction",
+        "C": "infrastructure",
+        "D": "anatomy"
+      },
+      "answer": "C",
+      "chosen": "B",
+      "correct": false,
+      "batch": 1,
+      "at": "2026-12-17"
+    },
+    {
+      "qid": 9,
+      "word": "congestion",
+      "stem": "Traffic ______ in the city centre gets much worse during the morning rush hour.",
+      "options": {
+        "A": "congestion",
+        "B": "consensus",
+        "C": "habitat",
+        "D": "expenditure"
+      },
+      "answer": "A",
+      "chosen": "A",
+      "correct": true,
+      "batch": 1,
+      "at": "2026-12-17"
+    },
+    {
+      "qid": 10,
+      "word": "compliance",
+      "stem": "Strict ______ with safety regulations is required on every construction site.",
+      "options": {
+        "A": "controversy",
+        "B": "habitat",
+        "C": "tendency",
+        "D": "compliance"
+      },
+      "answer": "D",
+      "chosen": "B",
+      "correct": false,
+      "batch": 1,
+      "at": "2026-12-17"
+    },
+    {
+      "qid": 11,
+      "word": "deteriorate",
+      "stem": "Without proper maintenance, the old bridge will ______ quickly.",
+      "options": {
+        "A": "assemble",
+        "B": "deteriorate",
+        "C": "allocate",
+        "D": "pursue"
+      },
+      "answer": "B",
+      "chosen": "B",
+      "correct": true,
+      "batch": 1,
+      "at": "2026-12-17"
+    },
+    {
+      "qid": 12,
+      "word": "credible",
+      "stem": "The witness gave a ______ account of the accident, and the police had no reason to doubt her.",
+      "options": {
+        "A": "rigid",
+        "B": "obsolete",
+        "C": "credible",
+        "D": "inevitable"
+      },
+      "answer": "C",
+      "chosen": "C",
+      "correct": true,
+      "batch": 1,
+      "at": "2026-12-17"
+    },
+    {
+      "qid": 13,
+      "word": "mitigate",
+      "stem": "Planting trees along the river can help ______ the risk of flooding.",
+      "options": {
+        "A": "mitigate",
+        "B": "neglect",
+        "C": "exploit",
+        "D": "impose"
+      },
+      "answer": "A",
+      "chosen": "A",
+      "correct": true,
+      "batch": 1,
+      "at": "2026-12-17"
+    },
+    {
+      "qid": 14,
+      "word": "vulnerable",
+      "stem": "Coastal towns are especially ______ to rising sea levels.",
+      "options": {
+        "A": "reluctant",
+        "B": "dominant",
+        "C": "mutual",
+        "D": "vulnerable"
+      },
+      "answer": "D",
+      "chosen": "B",
+      "correct": false,
+      "batch": 1,
+      "at": "2026-12-17"
+    },
+    {
+      "qid": 15,
+      "word": "prosperity",
+      "stem": "The region enjoyed decades of ______ before the industry collapsed.",
+      "options": {
+        "A": "poverty",
+        "B": "prosperity",
+        "C": "congestion",
+        "D": "hygiene"
+      },
+      "answer": "B",
+      "chosen": "B",
+      "correct": true,
       "batch": 1,
       "at": "2026-12-17"
     }
