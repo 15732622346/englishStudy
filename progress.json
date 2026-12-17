@@ -1,0 +1,543 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-17T00:00:00+08:00",
+  "config": {
+    "batch_size_words": 15,
+    "current_batch": 1
+  },
+  "words": {
+    "dungeon": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "heavily": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "illuminate": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "adorable": {
+      "status": "wrong",
+      "asked": 1,
+      "correct": 0,
+      "wrong": 1,
+      "last_seen": "2026-12-17",
+      "qids": [
+        1
+      ]
+    },
+    "brazen": {
+      "status": "wrong",
+      "asked": 1,
+      "correct": 0,
+      "wrong": 1,
+      "last_seen": "2026-12-17",
+      "qids": [
+        5
+      ]
+    },
+    "glacier": {
+      "status": "wrong",
+      "asked": 1,
+      "correct": 0,
+      "wrong": 1,
+      "last_seen": "2026-12-17",
+      "qids": [
+        4
+      ]
+    },
+    "uncomfortable": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "angle": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "bid": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "contradiction": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "anatomy": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "annual": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "suitcase": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "resident": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "enhanced": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "discuss": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "antique": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "acquaint": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "rival": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "attract": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "dandelion": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "barista": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "manufacturing": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "bullet": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "ingredient": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "allegedly": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "diamond": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "cushions": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "marvel": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "invasive": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "track": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "interact": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "continual": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "neighbors": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "administrative": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "blame": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "chapel": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "campaign": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "crushing": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "intrigued": {
+      "status": "wrong",
+      "asked": 1,
+      "correct": 0,
+      "wrong": 1,
+      "last_seen": "2026-12-17",
+      "qids": [
+        6
+      ]
+    },
+    "dab": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "pastries": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "argue": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "it's going to crowd out": {
+      "status": "skipped",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": [],
+      "note": "phrase_no_single_blank: 整句短语，暂无法成单空题，待决定是否改造成短语题"
+    },
+    "appreciate": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "beneficial": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "malware": {
+      "status": "wrong",
+      "asked": 1,
+      "correct": 0,
+      "wrong": 1,
+      "last_seen": "2026-12-17",
+      "qids": [
+        3
+      ]
+    },
+    "censor": {
+      "status": "wrong",
+      "asked": 1,
+      "correct": 0,
+      "wrong": 1,
+      "last_seen": "2026-12-17",
+      "qids": [
+        2
+      ]
+    },
+    "empire": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "neat": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    }
+  },
+  "batches": [
+    {
+      "id": 1,
+      "status": "open",
+      "qids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "words": [
+        "adorable",
+        "censor",
+        "malware",
+        "glacier",
+        "brazen",
+        "intrigued"
+      ]
+    }
+  ],
+  "records": [
+    {
+      "qid": 1,
+      "word": "adorable",
+      "stem": "Everyone in the office agreed that the little robot was ______, so they kept it on the desk all day.",
+      "options": {
+        "A": "annual",
+        "B": "adorable",
+        "C": "antique",
+        "D": "invasive"
+      },
+      "answer": "B",
+      "chosen": "A",
+      "correct": false,
+      "batch": 1,
+      "at": "2026-12-17"
+    },
+    {
+      "qid": 2,
+      "word": "censor",
+      "stem": "Officials moved quickly to ______ the article, and by morning the page showed nothing at all.",
+      "options": {
+        "A": "blame",
+        "B": "attract",
+        "C": "censor",
+        "D": "appreciate"
+      },
+      "answer": "C",
+      "chosen": "B",
+      "correct": false,
+      "batch": 1,
+      "at": "2026-12-17"
+    },
+    {
+      "qid": 3,
+      "word": "malware",
+      "stem": "The technician discovered ______ hidden in the attachment, and he warned the whole team at once.",
+      "options": {
+        "A": "pastries",
+        "B": "cushions",
+        "C": "anatomy",
+        "D": "malware"
+      },
+      "answer": "D",
+      "chosen": "B",
+      "correct": false,
+      "batch": 1,
+      "at": "2026-12-17"
+    },
+    {
+      "qid": 4,
+      "word": "glacier",
+      "stem": "The scientist explained how the ______ had slowly carved the valley over thousands of years.",
+      "options": {
+        "A": "glacier",
+        "B": "barista",
+        "C": "dandelion",
+        "D": "suitcase"
+      },
+      "answer": "A",
+      "chosen": "B",
+      "correct": false,
+      "batch": 1,
+      "at": "2026-12-17"
+    },
+    {
+      "qid": 5,
+      "word": "brazen",
+      "stem": "He walked straight past the guard with a ______ smile, as if the whole building belonged to him.",
+      "options": {
+        "A": "neat",
+        "B": "antique",
+        "C": "brazen",
+        "D": "beneficial"
+      },
+      "answer": "C",
+      "chosen": "A",
+      "correct": false,
+      "batch": 1,
+      "at": "2026-12-17"
+    },
+    {
+      "qid": 6,
+      "word": "intrigued",
+      "stem": "The children were ______ by the strange box and kept asking what could be inside.",
+      "options": {
+        "A": "annual",
+        "B": "intrigued",
+        "C": "crushing",
+        "D": "continual"
+      },
+      "answer": "B",
+      "chosen": "A",
+      "correct": false,
+      "batch": 1,
+      "at": "2026-12-17"
+    }
+  ]
+}
