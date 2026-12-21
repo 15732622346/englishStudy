@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T10:00:00+08:00",
+  "updated_at": "2026-12-21T10:00:00+08:00",
   "config": {
     "batch_size_words": 15,
-    "current_batch": 3
+    "current_batch": 4
   },
   "words": {
     "abandon": {
@@ -697,13 +697,14 @@
       "qids": []
     },
     "advocate": {
-      "status": "wrong",
-      "asked": 1,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 2,
+      "correct": 1,
       "wrong": 1,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "qids": [
-        22
+        22,
+        37
       ]
     },
     "aeronautics": {
@@ -1230,12 +1231,13 @@
     },
     "ambiguous": {
       "status": "wrong",
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "wrong": 1,
-      "last_seen": "2026-12-18",
+      "wrong": 2,
+      "last_seen": "2026-12-21",
       "qids": [
-        16
+        16,
+        31
       ]
     },
     "ambition": {
@@ -3128,12 +3130,13 @@
     },
     "bias": {
       "status": "wrong",
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "wrong": 1,
-      "last_seen": "2026-12-18",
+      "wrong": 2,
+      "last_seen": "2026-12-21",
       "qids": [
-        25
+        25,
+        40
       ]
     },
     "biased": {
@@ -5573,13 +5576,14 @@
       "qids": []
     },
     "cohesion": {
-      "status": "wrong",
-      "asked": 1,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 2,
+      "correct": 1,
       "wrong": 1,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "qids": [
-        26
+        26,
+        41
       ]
     },
     "coin": {
@@ -6234,12 +6238,13 @@
     },
     "concise": {
       "status": "wrong",
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "wrong": 1,
-      "last_seen": "2026-12-18",
+      "wrong": 2,
+      "last_seen": "2026-12-21",
       "qids": [
-        24
+        24,
+        39
       ]
     },
     "conclude": {
@@ -8351,13 +8356,14 @@
       "qids": []
     },
     "deficit": {
-      "status": "wrong",
-      "asked": 1,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 2,
+      "correct": 1,
       "wrong": 1,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "qids": [
-        28
+        28,
+        43
       ]
     },
     "define": {
@@ -9116,12 +9122,13 @@
     },
     "dilemma": {
       "status": "wrong",
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "wrong": 1,
-      "last_seen": "2026-12-18",
+      "wrong": 2,
+      "last_seen": "2026-12-21",
       "qids": [
-        18
+        18,
+        33
       ]
     },
     "dilemmas": {
@@ -10830,12 +10837,13 @@
     },
     "empirical": {
       "status": "wrong",
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "wrong": 1,
-      "last_seen": "2026-12-18",
+      "wrong": 2,
+      "last_seen": "2026-12-21",
       "qids": [
-        19
+        19,
+        34
       ]
     },
     "employ": {
@@ -11943,13 +11951,14 @@
       "qids": []
     },
     "explicit": {
-      "status": "wrong",
-      "asked": 1,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 2,
+      "correct": 1,
       "wrong": 1,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "qids": [
-        20
+        20,
+        35
       ]
     },
     "explicitly": {
@@ -16596,12 +16605,13 @@
     },
     "inevitable": {
       "status": "wrong",
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "wrong": 1,
-      "last_seen": "2026-12-18",
+      "wrong": 2,
+      "last_seen": "2026-12-21",
       "qids": [
-        23
+        23,
+        38
       ]
     },
     "infant": {
@@ -16678,12 +16688,13 @@
     },
     "inflation": {
       "status": "wrong",
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "wrong": 1,
-      "last_seen": "2026-12-18",
+      "wrong": 2,
+      "last_seen": "2026-12-21",
       "qids": [
-        30
+        30,
+        45
       ]
     },
     "inflict": {
@@ -18499,13 +18510,14 @@
       "qids": []
     },
     "legislation": {
-      "status": "wrong",
-      "asked": 1,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 2,
+      "correct": 1,
       "wrong": 1,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "qids": [
-        17
+        17,
+        32
       ]
     },
     "legislative": {
@@ -24370,12 +24382,13 @@
     },
     "prospect": {
       "status": "wrong",
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "wrong": 1,
-      "last_seen": "2026-12-18",
+      "wrong": 2,
+      "last_seen": "2026-12-21",
       "qids": [
-        27
+        27,
+        42
       ]
     },
     "prospective": {
@@ -26237,13 +26250,14 @@
       "qids": []
     },
     "revenue": {
-      "status": "wrong",
-      "asked": 1,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 2,
+      "correct": 1,
       "wrong": 1,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "qids": [
-        29
+        29,
+        44
       ]
     },
     "reverse": {
@@ -30152,12 +30166,13 @@
     },
     "surveillance": {
       "status": "wrong",
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "wrong": 1,
-      "last_seen": "2026-12-18",
+      "wrong": 2,
+      "last_seen": "2026-12-21",
       "qids": [
-        21
+        21,
+        36
       ]
     },
     "survival": {
@@ -33682,6 +33697,44 @@
     },
     {
       "id": 3,
+      "status": "closed",
+      "qids": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "words": [
+        "ambiguous",
+        "legislation",
+        "dilemma",
+        "empirical",
+        "explicit",
+        "surveillance",
+        "advocate",
+        "inevitable",
+        "concise",
+        "bias",
+        "cohesion",
+        "prospect",
+        "deficit",
+        "revenue",
+        "inflation"
+      ]
+    },
+    {
+      "id": 4,
       "status": "open",
       "qids": [],
       "words": []
@@ -34167,6 +34220,261 @@
       "correct": false,
       "batch": 2,
       "at": "2026-12-18"
+    },
+    {
+      "qid": 31,
+      "word": "ambiguous",
+      "stem": "His answer was deliberately ______, so nobody could tell which side he actually supported.",
+      "options": {
+        "A": "concise",
+        "B": "explicit",
+        "C": "ambiguous",
+        "D": "credible"
+      },
+      "answer": "C",
+      "chosen": "A",
+      "correct": false,
+      "batch": 3,
+      "retest": true,
+      "at": "2026-12-21"
+    },
+    {
+      "qid": 32,
+      "word": "legislation",
+      "stem": "The ______ requires all new buildings to meet strict energy standards.",
+      "options": {
+        "A": "legislation",
+        "B": "revenue",
+        "C": "subsidy",
+        "D": "jurisdiction"
+      },
+      "answer": "A",
+      "chosen": "A",
+      "correct": true,
+      "batch": 3,
+      "retest": true,
+      "at": "2026-12-21"
+    },
+    {
+      "qid": 33,
+      "word": "dilemma",
+      "stem": "She was in a ______: accept the promotion and move abroad, or stay near her family.",
+      "options": {
+        "A": "prospect",
+        "B": "dilemma",
+        "C": "tendency",
+        "D": "consensus"
+      },
+      "answer": "B",
+      "chosen": "D",
+      "correct": false,
+      "batch": 3,
+      "retest": true,
+      "at": "2026-12-21"
+    },
+    {
+      "qid": 34,
+      "word": "empirical",
+      "stem": "So far, no ______ study has shown that the supplement actually works.",
+      "options": {
+        "A": "mutual",
+        "B": "rigid",
+        "C": "empirical",
+        "D": "obsolete"
+      },
+      "answer": "C",
+      "chosen": "A",
+      "correct": false,
+      "batch": 3,
+      "retest": true,
+      "at": "2026-12-21"
+    },
+    {
+      "qid": 35,
+      "word": "explicit",
+      "stem": "He gave ______ instructions on how to reach the office, down to the last turn.",
+      "options": {
+        "A": "implicit",
+        "B": "explicit",
+        "C": "ambiguous",
+        "D": "reluctant"
+      },
+      "answer": "B",
+      "chosen": "B",
+      "correct": true,
+      "batch": 3,
+      "retest": true,
+      "at": "2026-12-21"
+    },
+    {
+      "qid": 36,
+      "word": "surveillance",
+      "stem": "The suspect was kept under constant ______ after his release.",
+      "options": {
+        "A": "bias",
+        "B": "propaganda",
+        "C": "surveillance",
+        "D": "cohesion"
+      },
+      "answer": "C",
+      "chosen": "A",
+      "correct": false,
+      "batch": 3,
+      "retest": true,
+      "at": "2026-12-21"
+    },
+    {
+      "qid": 37,
+      "word": "advocate",
+      "stem": "Groups like hers ______ for better mental health services in rural areas.",
+      "options": {
+        "A": "advocate",
+        "B": "impose",
+        "C": "exploit",
+        "D": "neglect"
+      },
+      "answer": "A",
+      "chosen": "A",
+      "correct": true,
+      "batch": 3,
+      "retest": true,
+      "at": "2026-12-21"
+    },
+    {
+      "qid": 38,
+      "word": "inevitable",
+      "stem": "Given the heavy rain, delays on the motorway were ______.",
+      "options": {
+        "A": "concise",
+        "B": "rigid",
+        "C": "mutual",
+        "D": "inevitable"
+      },
+      "answer": "D",
+      "chosen": "A",
+      "correct": false,
+      "batch": 3,
+      "retest": true,
+      "at": "2026-12-21"
+    },
+    {
+      "qid": 39,
+      "word": "concise",
+      "stem": "Please keep your summary ______; we only have five minutes.",
+      "options": {
+        "A": "concise",
+        "B": "rigid",
+        "C": "obsolete",
+        "D": "mutual"
+      },
+      "answer": "A",
+      "chosen": "C",
+      "correct": false,
+      "batch": 3,
+      "retest": true,
+      "at": "2026-12-21"
+    },
+    {
+      "qid": 40,
+      "word": "bias",
+      "stem": "The newspaper was accused of political ______ in its reporting.",
+      "options": {
+        "A": "cohesion",
+        "B": "bias",
+        "C": "consensus",
+        "D": "integrity"
+      },
+      "answer": "B",
+      "chosen": "A",
+      "correct": false,
+      "batch": 3,
+      "retest": true,
+      "at": "2026-12-21"
+    },
+    {
+      "qid": 41,
+      "word": "cohesion",
+      "stem": "A shared language strengthens the ______ of a nation.",
+      "options": {
+        "A": "cohesion",
+        "B": "bias",
+        "C": "penalty",
+        "D": "surplus"
+      },
+      "answer": "A",
+      "chosen": "A",
+      "correct": true,
+      "batch": 3,
+      "retest": true,
+      "at": "2026-12-21"
+    },
+    {
+      "qid": 42,
+      "word": "prospect",
+      "stem": "The ______ of moving to a bigger city excited her.",
+      "options": {
+        "A": "penalty",
+        "B": "surplus",
+        "C": "prospect",
+        "D": "deficit"
+      },
+      "answer": "C",
+      "chosen": "A",
+      "correct": false,
+      "batch": 3,
+      "retest": true,
+      "at": "2026-12-21"
+    },
+    {
+      "qid": 43,
+      "word": "deficit",
+      "stem": "The budget ______ grew as spending outpaced income.",
+      "options": {
+        "A": "deficit",
+        "B": "surplus",
+        "C": "revenue",
+        "D": "penalty"
+      },
+      "answer": "A",
+      "chosen": "A",
+      "correct": true,
+      "batch": 3,
+      "retest": true,
+      "at": "2026-12-21"
+    },
+    {
+      "qid": 44,
+      "word": "revenue",
+      "stem": "The government relies on tourism for most of its ______.",
+      "options": {
+        "A": "penalty",
+        "B": "revenue",
+        "C": "deficit",
+        "D": "welfare"
+      },
+      "answer": "B",
+      "chosen": "B",
+      "correct": true,
+      "batch": 3,
+      "retest": true,
+      "at": "2026-12-21"
+    },
+    {
+      "qid": 45,
+      "word": "inflation",
+      "stem": "High ______ erodes the value of savings over time.",
+      "options": {
+        "A": "subsidy",
+        "B": "corruption",
+        "C": "inflation",
+        "D": "welfare"
+      },
+      "answer": "C",
+      "chosen": "B",
+      "correct": false,
+      "batch": 3,
+      "retest": true,
+      "at": "2026-12-21"
     }
   ]
 }
