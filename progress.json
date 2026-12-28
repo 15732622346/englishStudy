@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T10:00:00+08:00",
+  "updated_at": "2026-12-29T10:00:00+08:00",
   "config": {
     "batch_size_words": 15,
-    "current_batch": 5
+    "current_batch": 6
   },
   "words": {
     "abandon": {
@@ -608,12 +608,13 @@
     },
     "adorable": {
       "status": "wrong",
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "wrong": 1,
-      "last_seen": "2026-12-17",
+      "wrong": 2,
+      "last_seen": "2026-12-29",
       "qids": [
-        1
+        1,
+        74
       ]
     },
     "advantage": {
@@ -1055,12 +1056,13 @@
     },
     "allocate": {
       "status": "wrong",
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "wrong": 1,
-      "last_seen": "2026-12-28",
+      "wrong": 2,
+      "last_seen": "2026-12-29",
       "qids": [
-        47
+        47,
+        62
       ]
     },
     "allocation": {
@@ -3231,12 +3233,13 @@
     },
     "biodiversity": {
       "status": "wrong",
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "wrong": 1,
-      "last_seen": "2026-12-28",
+      "wrong": 2,
+      "last_seen": "2026-12-29",
       "qids": [
-        52
+        52,
+        66
       ]
     },
     "biography": {
@@ -4707,12 +4710,13 @@
     },
     "censor": {
       "status": "wrong",
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "wrong": 1,
-      "last_seen": "2026-12-17",
+      "wrong": 2,
+      "last_seen": "2026-12-29",
       "qids": [
-        2
+        2,
+        75
       ]
     },
     "censure": {
@@ -6575,12 +6579,13 @@
     },
     "conservation": {
       "status": "wrong",
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "wrong": 1,
-      "last_seen": "2026-12-28",
+      "wrong": 2,
+      "last_seen": "2026-12-29",
       "qids": [
-        49
+        49,
+        63
       ]
     },
     "conserve": {
@@ -8898,12 +8903,13 @@
     },
     "deterrent": {
       "status": "wrong",
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "wrong": 1,
-      "last_seen": "2026-12-28",
+      "wrong": 2,
+      "last_seen": "2026-12-29",
       "qids": [
-        53
+        53,
+        67
       ]
     },
     "detour": {
@@ -10785,12 +10791,13 @@
     },
     "emission": {
       "status": "wrong",
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "wrong": 1,
-      "last_seen": "2026-12-28",
+      "wrong": 2,
+      "last_seen": "2026-12-29",
       "qids": [
-        54
+        54,
+        68
       ]
     },
     "emissions": {
@@ -11621,13 +11628,14 @@
       "qids": []
     },
     "exacerbate": {
-      "status": "wrong",
-      "asked": 1,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 2,
+      "correct": 1,
       "wrong": 1,
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "qids": [
-        56
+        56,
+        70
       ]
     },
     "exaggerate": {
@@ -12587,12 +12595,13 @@
     },
     "feasible": {
       "status": "wrong",
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "wrong": 1,
-      "last_seen": "2026-12-28",
+      "wrong": 2,
+      "last_seen": "2026-12-29",
       "qids": [
-        57
+        57,
+        71
       ]
     },
     "feat": {
@@ -14927,12 +14936,13 @@
     },
     "habitat": {
       "status": "wrong",
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "wrong": 1,
-      "last_seen": "2026-12-28",
+      "wrong": 2,
+      "last_seen": "2026-12-29",
       "qids": [
-        50
+        50,
+        64
       ]
     },
     "habitual": {
@@ -16385,12 +16395,13 @@
     },
     "incentive": {
       "status": "wrong",
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "wrong": 1,
-      "last_seen": "2026-12-28",
+      "wrong": 2,
+      "last_seen": "2026-12-29",
       "qids": [
-        46
+        46,
+        61
       ]
     },
     "inches": {
@@ -16914,13 +16925,14 @@
       "qids": []
     },
     "innovative": {
-      "status": "wrong",
-      "asked": 1,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 2,
+      "correct": 1,
       "wrong": 1,
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "qids": [
-        58
+        58,
+        72
       ]
     },
     "input": {
@@ -17189,12 +17201,13 @@
     },
     "integrate": {
       "status": "wrong",
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "wrong": 1,
-      "last_seen": "2026-12-28",
+      "wrong": 2,
+      "last_seen": "2026-12-29",
       "qids": [
-        59
+        59,
+        73
       ]
     },
     "integrated": {
@@ -23944,12 +23957,13 @@
     },
     "prevalent": {
       "status": "wrong",
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "wrong": 1,
-      "last_seen": "2026-12-28",
+      "wrong": 2,
+      "last_seen": "2026-12-29",
       "qids": [
-        55
+        55,
+        69
       ]
     },
     "preventative": {
@@ -25775,12 +25789,13 @@
     },
     "renewable": {
       "status": "wrong",
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "wrong": 1,
-      "last_seen": "2026-12-28",
+      "wrong": 2,
+      "last_seen": "2026-12-29",
       "qids": [
-        51
+        51,
+        65
       ]
     },
     "renewal": {
@@ -33803,6 +33818,44 @@
     },
     {
       "id": 5,
+      "status": "closed",
+      "qids": [
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75
+      ],
+      "words": [
+        "incentive",
+        "allocate",
+        "conservation",
+        "habitat",
+        "renewable",
+        "biodiversity",
+        "deterrent",
+        "emission",
+        "prevalent",
+        "exacerbate",
+        "feasible",
+        "innovative",
+        "integrate",
+        "adorable",
+        "censor"
+      ]
+    },
+    {
+      "id": 6,
       "status": "open",
       "qids": [],
       "words": []
@@ -34783,6 +34836,261 @@
       "correct": true,
       "batch": 4,
       "at": "2026-12-28"
+    },
+    {
+      "qid": 61,
+      "word": "incentive",
+      "stem": "Tax breaks were introduced as an ______ for firms to invest in cleaner technology.",
+      "options": {
+        "A": "penalty",
+        "B": "surplus",
+        "C": "welfare",
+        "D": "incentive"
+      },
+      "answer": "D",
+      "chosen": "A",
+      "correct": false,
+      "batch": 5,
+      "retest": true,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 62,
+      "word": "allocate",
+      "stem": "The teacher will ______ twenty minutes at the end for questions.",
+      "options": {
+        "A": "exploit",
+        "B": "neglect",
+        "C": "allocate",
+        "D": "contradict"
+      },
+      "answer": "C",
+      "chosen": "D",
+      "correct": false,
+      "batch": 5,
+      "retest": true,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 63,
+      "word": "conservation",
+      "stem": "Water ______ projects help farmers survive dry seasons.",
+      "options": {
+        "A": "inflation",
+        "B": "conservation",
+        "C": "corruption",
+        "D": "penalty"
+      },
+      "answer": "B",
+      "chosen": "A",
+      "correct": false,
+      "batch": 5,
+      "retest": true,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 64,
+      "word": "habitat",
+      "stem": "Pollution has destroyed the ______ where these birds nest.",
+      "options": {
+        "A": "revenue",
+        "B": "surplus",
+        "C": "incentive",
+        "D": "habitat"
+      },
+      "answer": "D",
+      "chosen": "A",
+      "correct": false,
+      "batch": 5,
+      "retest": true,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 65,
+      "word": "renewable",
+      "stem": "Solar and wind are the fastest-growing forms of ______ energy.",
+      "options": {
+        "A": "obsolete",
+        "B": "mutual",
+        "C": "renewable",
+        "D": "rigid"
+      },
+      "answer": "C",
+      "chosen": "A",
+      "correct": false,
+      "batch": 5,
+      "retest": true,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 66,
+      "word": "biodiversity",
+      "stem": "Cutting down the rainforest threatens the ______ of the whole region.",
+      "options": {
+        "A": "bureaucracy",
+        "B": "welfare",
+        "C": "accountability",
+        "D": "biodiversity"
+      },
+      "answer": "D",
+      "chosen": "A",
+      "correct": false,
+      "batch": 5,
+      "retest": true,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 67,
+      "word": "deterrent",
+      "stem": "Cameras on the street served as a ______ against vandalism.",
+      "options": {
+        "A": "subsidy",
+        "B": "revenue",
+        "C": "deterrent",
+        "D": "welfare"
+      },
+      "answer": "C",
+      "chosen": "A",
+      "correct": false,
+      "batch": 5,
+      "retest": true,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 68,
+      "word": "emission",
+      "stem": "Scientists measured the ______ of CO2 from the soil.",
+      "options": {
+        "A": "revenue",
+        "B": "emission",
+        "C": "penalty",
+        "D": "deficit"
+      },
+      "answer": "B",
+      "chosen": "A",
+      "correct": false,
+      "batch": 5,
+      "retest": true,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 69,
+      "word": "prevalent",
+      "stem": "This belief is still ______ among older generations.",
+      "options": {
+        "A": "obsolete",
+        "B": "mutual",
+        "C": "concise",
+        "D": "prevalent"
+      },
+      "answer": "D",
+      "chosen": "A",
+      "correct": false,
+      "batch": 5,
+      "retest": true,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 70,
+      "word": "exacerbate",
+      "stem": "Poor communication can ______ an already tense situation.",
+      "options": {
+        "A": "alleviate",
+        "B": "allocate",
+        "C": "exacerbate",
+        "D": "impose"
+      },
+      "answer": "C",
+      "chosen": "C",
+      "correct": true,
+      "batch": 5,
+      "retest": true,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 71,
+      "word": "feasible",
+      "stem": "It is not ______ to run the whole test in one afternoon.",
+      "options": {
+        "A": "obsolete",
+        "B": "mutual",
+        "C": "concise",
+        "D": "feasible"
+      },
+      "answer": "D",
+      "chosen": "C",
+      "correct": false,
+      "batch": 5,
+      "retest": true,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 72,
+      "word": "innovative",
+      "stem": "Their ______ design won several international awards.",
+      "options": {
+        "A": "obsolete",
+        "B": "innovative",
+        "C": "rigid",
+        "D": "reluctant"
+      },
+      "answer": "B",
+      "chosen": "B",
+      "correct": true,
+      "batch": 5,
+      "retest": true,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 73,
+      "word": "integrate",
+      "stem": "The new system will ______ payments, records and customer data in one place.",
+      "options": {
+        "A": "contradict",
+        "B": "exploit",
+        "C": "integrate",
+        "D": "neglect"
+      },
+      "answer": "C",
+      "chosen": "B",
+      "correct": false,
+      "batch": 5,
+      "retest": true,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 74,
+      "word": "adorable",
+      "stem": "The baby's ______ laugh made everyone in the room smile.",
+      "options": {
+        "A": "obsolete",
+        "B": "rigid",
+        "C": "mutual",
+        "D": "adorable"
+      },
+      "answer": "D",
+      "chosen": "B",
+      "correct": false,
+      "batch": 5,
+      "retest": true,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 75,
+      "word": "censor",
+      "stem": "The government tried to ______ any report that criticised the war.",
+      "options": {
+        "A": "censor",
+        "B": "exploit",
+        "C": "integrate",
+        "D": "allocate"
+      },
+      "answer": "A",
+      "chosen": "B",
+      "correct": false,
+      "batch": 5,
+      "retest": true,
+      "at": "2026-12-29"
     }
   ]
 }
