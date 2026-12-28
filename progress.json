@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T10:00:00+08:00",
+  "updated_at": "2026-12-28T10:00:00+08:00",
   "config": {
     "batch_size_words": 15,
-    "current_batch": 4
+    "current_batch": 5
   },
   "words": {
     "abandon": {
@@ -1054,12 +1054,14 @@
       "qids": []
     },
     "allocate": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-28",
+      "qids": [
+        47
+      ]
     },
     "allocation": {
       "status": "new",
@@ -3228,12 +3230,14 @@
       "qids": []
     },
     "biodiversity": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-28",
+      "qids": [
+        52
+      ]
     },
     "biography": {
       "status": "new",
@@ -6570,12 +6574,14 @@
       "qids": []
     },
     "conservation": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-28",
+      "qids": [
+        49
+      ]
     },
     "conserve": {
       "status": "new",
@@ -6698,12 +6704,14 @@
       "qids": []
     },
     "constraint": {
-      "status": "new",
-      "asked": 0,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 1,
+      "correct": 1,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-28",
+      "qids": [
+        60
+      ]
     },
     "construct": {
       "status": "new",
@@ -8889,12 +8897,14 @@
       "qids": []
     },
     "deterrent": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-28",
+      "qids": [
+        53
+      ]
     },
     "detour": {
       "status": "new",
@@ -8913,12 +8923,14 @@
       "qids": []
     },
     "detrimental": {
-      "status": "new",
-      "asked": 0,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 1,
+      "correct": 1,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-28",
+      "qids": [
+        48
+      ]
     },
     "devastating": {
       "status": "new",
@@ -10772,12 +10784,14 @@
       "qids": []
     },
     "emission": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-28",
+      "qids": [
+        54
+      ]
     },
     "emissions": {
       "status": "new",
@@ -11607,12 +11621,14 @@
       "qids": []
     },
     "exacerbate": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-28",
+      "qids": [
+        56
+      ]
     },
     "exaggerate": {
       "status": "new",
@@ -12570,12 +12586,14 @@
       "qids": []
     },
     "feasible": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-28",
+      "qids": [
+        57
+      ]
     },
     "feat": {
       "status": "new",
@@ -14908,12 +14926,14 @@
       "qids": []
     },
     "habitat": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-28",
+      "qids": [
+        50
+      ]
     },
     "habitual": {
       "status": "new",
@@ -16364,12 +16384,14 @@
       "qids": []
     },
     "incentive": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-28",
+      "qids": [
+        46
+      ]
     },
     "inches": {
       "status": "new",
@@ -16892,12 +16914,14 @@
       "qids": []
     },
     "innovative": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-28",
+      "qids": [
+        58
+      ]
     },
     "input": {
       "status": "new",
@@ -17164,12 +17188,14 @@
       "qids": []
     },
     "integrate": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-28",
+      "qids": [
+        59
+      ]
     },
     "integrated": {
       "status": "new",
@@ -23917,12 +23943,14 @@
       "qids": []
     },
     "prevalent": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-28",
+      "qids": [
+        55
+      ]
     },
     "preventative": {
       "status": "new",
@@ -25746,12 +25774,14 @@
       "qids": []
     },
     "renewable": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-28",
+      "qids": [
+        51
+      ]
     },
     "renewal": {
       "status": "new",
@@ -33735,6 +33765,44 @@
     },
     {
       "id": 4,
+      "status": "closed",
+      "qids": [
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "words": [
+        "incentive",
+        "allocate",
+        "detrimental",
+        "conservation",
+        "habitat",
+        "renewable",
+        "biodiversity",
+        "deterrent",
+        "emission",
+        "prevalent",
+        "exacerbate",
+        "feasible",
+        "innovative",
+        "integrate",
+        "constraint"
+      ]
+    },
+    {
+      "id": 5,
       "status": "open",
       "qids": [],
       "words": []
@@ -34475,6 +34543,246 @@
       "batch": 3,
       "retest": true,
       "at": "2026-12-21"
+    },
+    {
+      "qid": 46,
+      "word": "incentive",
+      "stem": "The company offered a bonus as an ______ to meet the deadline.",
+      "options": {
+        "A": "penalty",
+        "B": "surplus",
+        "C": "deficit",
+        "D": "incentive"
+      },
+      "answer": "D",
+      "chosen": "A",
+      "correct": false,
+      "batch": 4,
+      "at": "2026-12-28"
+    },
+    {
+      "qid": 47,
+      "word": "allocate",
+      "stem": "The government must ______ limited resources fairly among the regions.",
+      "options": {
+        "A": "exploit",
+        "B": "allocate",
+        "C": "neglect",
+        "D": "contradict"
+      },
+      "answer": "B",
+      "chosen": "D",
+      "correct": false,
+      "batch": 4,
+      "at": "2026-12-28"
+    },
+    {
+      "qid": 48,
+      "word": "detrimental",
+      "stem": "Smoking is ______ to both your lungs and your wallet.",
+      "options": {
+        "A": "beneficial",
+        "B": "crucial",
+        "C": "detrimental",
+        "D": "neutral"
+      },
+      "answer": "C",
+      "chosen": "C",
+      "correct": true,
+      "batch": 4,
+      "at": "2026-12-28"
+    },
+    {
+      "qid": 49,
+      "word": "conservation",
+      "stem": "Wildlife ______ groups are fighting to protect what is left of the forest.",
+      "options": {
+        "A": "corruption",
+        "B": "inflation",
+        "C": "legislation",
+        "D": "conservation"
+      },
+      "answer": "D",
+      "chosen": "A",
+      "correct": false,
+      "batch": 4,
+      "at": "2026-12-28"
+    },
+    {
+      "qid": 50,
+      "word": "habitat",
+      "stem": "Deforestation is destroying the natural ______ of many rare species.",
+      "options": {
+        "A": "surplus",
+        "B": "penalty",
+        "C": "habitat",
+        "D": "revenue"
+      },
+      "answer": "C",
+      "chosen": "A",
+      "correct": false,
+      "batch": 4,
+      "at": "2026-12-28"
+    },
+    {
+      "qid": 51,
+      "word": "renewable",
+      "stem": "The country aims to generate half its electricity from ______ sources by 2030.",
+      "options": {
+        "A": "obsolete",
+        "B": "renewable",
+        "C": "rigid",
+        "D": "mutual"
+      },
+      "answer": "B",
+      "chosen": "A",
+      "correct": false,
+      "batch": 4,
+      "at": "2026-12-28"
+    },
+    {
+      "qid": 52,
+      "word": "biodiversity",
+      "stem": "The reef supports an astonishing level of ______, with thousands of species.",
+      "options": {
+        "A": "bureaucracy",
+        "B": "accountability",
+        "C": "biodiversity",
+        "D": "welfare"
+      },
+      "answer": "C",
+      "chosen": "B",
+      "correct": false,
+      "batch": 4,
+      "at": "2026-12-28"
+    },
+    {
+      "qid": 53,
+      "word": "deterrent",
+      "stem": "Many believe that longer prison sentences act as a ______ to crime.",
+      "options": {
+        "A": "subsidy",
+        "B": "revenue",
+        "C": "welfare",
+        "D": "deterrent"
+      },
+      "answer": "D",
+      "chosen": "A",
+      "correct": false,
+      "batch": 4,
+      "at": "2026-12-28"
+    },
+    {
+      "qid": 54,
+      "word": "emission",
+      "stem": "The new rules aim to cut carbon ______ from factories by half.",
+      "options": {
+        "A": "revenue",
+        "B": "emission",
+        "C": "penalty",
+        "D": "surplus"
+      },
+      "answer": "B",
+      "chosen": "A",
+      "correct": false,
+      "batch": 4,
+      "at": "2026-12-28"
+    },
+    {
+      "qid": 55,
+      "word": "prevalent",
+      "stem": "This disease is more ______ in areas without clean water.",
+      "options": {
+        "A": "obsolete",
+        "B": "mutual",
+        "C": "prevalent",
+        "D": "concise"
+      },
+      "answer": "C",
+      "chosen": "A",
+      "correct": false,
+      "batch": 4,
+      "at": "2026-12-28"
+    },
+    {
+      "qid": 56,
+      "word": "exacerbate",
+      "stem": "Cutting public transport funding would only ______ traffic problems.",
+      "options": {
+        "A": "alleviate",
+        "B": "allocate",
+        "C": "impose",
+        "D": "exacerbate"
+      },
+      "answer": "D",
+      "chosen": "A",
+      "correct": false,
+      "batch": 4,
+      "at": "2026-12-28"
+    },
+    {
+      "qid": 57,
+      "word": "feasible",
+      "stem": "The plan sounds good, but is it ______ with such a small budget?",
+      "options": {
+        "A": "obsolete",
+        "B": "feasible",
+        "C": "rigid",
+        "D": "mutual"
+      },
+      "answer": "B",
+      "chosen": "A",
+      "correct": false,
+      "batch": 4,
+      "at": "2026-12-28"
+    },
+    {
+      "qid": 58,
+      "word": "innovative",
+      "stem": "The company is known for its ______ approach to packaging.",
+      "options": {
+        "A": "obsolete",
+        "B": "reluctant",
+        "C": "innovative",
+        "D": "rigid"
+      },
+      "answer": "C",
+      "chosen": "A",
+      "correct": false,
+      "batch": 4,
+      "at": "2026-12-28"
+    },
+    {
+      "qid": 59,
+      "word": "integrate",
+      "stem": "The software is designed to ______ data from several sources.",
+      "options": {
+        "A": "contradict",
+        "B": "exploit",
+        "C": "impose",
+        "D": "integrate"
+      },
+      "answer": "D",
+      "chosen": "A",
+      "correct": false,
+      "batch": 4,
+      "at": "2026-12-28"
+    },
+    {
+      "qid": 60,
+      "word": "constraint",
+      "stem": "Time is the main ______ on what we can finish this term.",
+      "options": {
+        "A": "surplus",
+        "B": "constraint",
+        "C": "incentive",
+        "D": "revenue"
+      },
+      "answer": "B",
+      "chosen": "B",
+      "correct": true,
+      "batch": 4,
+      "at": "2026-12-28"
     }
   ]
 }
