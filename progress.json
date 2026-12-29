@@ -3,7 +3,7 @@
   "updated_at": "2026-12-29T10:00:00+08:00",
   "config": {
     "batch_size_words": 15,
-    "current_batch": 6
+    "current_batch": 7
   },
   "words": {
     "abandon": {
@@ -1030,12 +1030,13 @@
     },
     "alleviate": {
       "status": "wrong",
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "wrong": 1,
-      "last_seen": "2026-12-17",
+      "wrong": 2,
+      "last_seen": "2026-12-29",
       "qids": [
-        7
+        7,
+        84
       ]
     },
     "alley": {
@@ -3134,13 +3135,14 @@
     },
     "bias": {
       "status": "wrong",
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "wrong": 2,
-      "last_seen": "2026-12-21",
+      "wrong": 3,
+      "last_seen": "2026-12-29",
       "qids": [
         25,
-        40
+        40,
+        77
       ]
     },
     "biased": {
@@ -3692,12 +3694,13 @@
     },
     "brazen": {
       "status": "wrong",
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "wrong": 1,
-      "last_seen": "2026-12-17",
+      "wrong": 2,
+      "last_seen": "2026-12-29",
       "qids": [
-        5
+        5,
+        85
       ]
     },
     "breadth": {
@@ -6044,12 +6047,13 @@
     },
     "compliance": {
       "status": "wrong",
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "wrong": 1,
-      "last_seen": "2026-12-17",
+      "wrong": 2,
+      "last_seen": "2026-12-29",
       "qids": [
-        10
+        10,
+        86
       ]
     },
     "complicate": {
@@ -6245,14 +6249,15 @@
       "qids": []
     },
     "concise": {
-      "status": "wrong",
-      "asked": 2,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 3,
+      "correct": 1,
       "wrong": 2,
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-29",
       "qids": [
         24,
-        39
+        39,
+        82
       ]
     },
     "conclude": {
@@ -9140,13 +9145,14 @@
     },
     "dilemma": {
       "status": "wrong",
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "wrong": 2,
-      "last_seen": "2026-12-21",
+      "wrong": 3,
+      "last_seen": "2026-12-29",
       "qids": [
         18,
-        33
+        33,
+        79
       ]
     },
     "dilemmas": {
@@ -10858,13 +10864,14 @@
     },
     "empirical": {
       "status": "wrong",
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "wrong": 2,
-      "last_seen": "2026-12-21",
+      "wrong": 3,
+      "last_seen": "2026-12-29",
       "qids": [
         19,
-        34
+        34,
+        80
       ]
     },
     "employ": {
@@ -14238,12 +14245,13 @@
     },
     "glacier": {
       "status": "wrong",
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "wrong": 1,
-      "last_seen": "2026-12-17",
+      "wrong": 2,
+      "last_seen": "2026-12-29",
       "qids": [
-        4
+        4,
+        87
       ]
     },
     "gland": {
@@ -16638,13 +16646,14 @@
     },
     "inevitable": {
       "status": "wrong",
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "wrong": 2,
-      "last_seen": "2026-12-21",
+      "wrong": 3,
+      "last_seen": "2026-12-29",
       "qids": [
         23,
-        38
+        38,
+        78
       ]
     },
     "infant": {
@@ -16772,12 +16781,13 @@
     },
     "infrastructure": {
       "status": "wrong",
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "wrong": 1,
-      "last_seen": "2026-12-17",
+      "wrong": 2,
+      "last_seen": "2026-12-29",
       "qids": [
-        8
+        8,
+        88
       ]
     },
     "infringe": {
@@ -17492,12 +17502,13 @@
     },
     "intrigued": {
       "status": "wrong",
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "wrong": 1,
-      "last_seen": "2026-12-17",
+      "wrong": 2,
+      "last_seen": "2026-12-29",
       "qids": [
-        6
+        6,
+        89
       ]
     },
     "intrinsic": {
@@ -19297,12 +19308,13 @@
     },
     "malware": {
       "status": "wrong",
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "wrong": 1,
-      "last_seen": "2026-12-17",
+      "wrong": 2,
+      "last_seen": "2026-12-29",
       "qids": [
-        3
+        3,
+        90
       ]
     },
     "mammal": {
@@ -24424,13 +24436,14 @@
     },
     "prospect": {
       "status": "wrong",
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "wrong": 2,
-      "last_seen": "2026-12-21",
+      "wrong": 3,
+      "last_seen": "2026-12-29",
       "qids": [
         27,
-        42
+        42,
+        83
       ]
     },
     "prospective": {
@@ -30211,13 +30224,14 @@
     },
     "surveillance": {
       "status": "wrong",
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "wrong": 2,
-      "last_seen": "2026-12-21",
+      "wrong": 3,
+      "last_seen": "2026-12-29",
       "qids": [
         21,
-        36
+        36,
+        81
       ]
     },
     "survival": {
@@ -33086,12 +33100,13 @@
     },
     "vulnerable": {
       "status": "wrong",
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "wrong": 1,
-      "last_seen": "2026-12-17",
+      "wrong": 2,
+      "last_seen": "2026-12-29",
       "qids": [
-        14
+        14,
+        76
       ]
     },
     "wage": {
@@ -33856,6 +33871,44 @@
     },
     {
       "id": 6,
+      "status": "closed",
+      "qids": [
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "words": [
+        "vulnerable",
+        "bias",
+        "inevitable",
+        "dilemma",
+        "empirical",
+        "surveillance",
+        "concise",
+        "prospect",
+        "alleviate",
+        "brazen",
+        "compliance",
+        "glacier",
+        "infrastructure",
+        "intrigued",
+        "malware"
+      ]
+    },
+    {
+      "id": 7,
       "status": "open",
       "qids": [],
       "words": []
@@ -35089,6 +35142,261 @@
       "chosen": "B",
       "correct": false,
       "batch": 5,
+      "retest": true,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 76,
+      "word": "vulnerable",
+      "stem": "Young children are more ______ to infections than adults.",
+      "options": {
+        "A": "obsolete",
+        "B": "mutual",
+        "C": "vulnerable",
+        "D": "rigid"
+      },
+      "answer": "C",
+      "chosen": "B",
+      "correct": false,
+      "batch": 6,
+      "retest": true,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 77,
+      "word": "bias",
+      "stem": "The judges were warned not to let personal ______ affect their decision.",
+      "options": {
+        "A": "cohesion",
+        "B": "integrity",
+        "C": "consensus",
+        "D": "bias"
+      },
+      "answer": "D",
+      "chosen": "C",
+      "correct": false,
+      "batch": 6,
+      "retest": true,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 78,
+      "word": "inevitable",
+      "stem": "Some level of conflict is ______ in any long-term relationship.",
+      "options": {
+        "A": "concise",
+        "B": "inevitable",
+        "C": "rigid",
+        "D": "mutual"
+      },
+      "answer": "B",
+      "chosen": "A",
+      "correct": false,
+      "batch": 6,
+      "retest": true,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 79,
+      "word": "dilemma",
+      "stem": "The council faces a ______: raise taxes or cut public services.",
+      "options": {
+        "A": "prospect",
+        "B": "dilemma",
+        "C": "tendency",
+        "D": "consensus"
+      },
+      "answer": "B",
+      "chosen": "A",
+      "correct": false,
+      "batch": 6,
+      "retest": true,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 80,
+      "word": "empirical",
+      "stem": "The claim is interesting but lacks ______ support.",
+      "options": {
+        "A": "mutual",
+        "B": "rigid",
+        "C": "concise",
+        "D": "empirical"
+      },
+      "answer": "D",
+      "chosen": "A",
+      "correct": false,
+      "batch": 6,
+      "retest": true,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 81,
+      "word": "surveillance",
+      "stem": "The building is under twenty-four-hour ______.",
+      "options": {
+        "A": "inflation",
+        "B": "surplus",
+        "C": "surveillance",
+        "D": "welfare"
+      },
+      "answer": "C",
+      "chosen": "A",
+      "correct": false,
+      "batch": 6,
+      "retest": true,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 82,
+      "word": "concise",
+      "stem": "His email was ______, just three lines.",
+      "options": {
+        "A": "obsolete",
+        "B": "concise",
+        "C": "mutual",
+        "D": "reluctant"
+      },
+      "answer": "B",
+      "chosen": "B",
+      "correct": true,
+      "batch": 6,
+      "retest": true,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 83,
+      "word": "prospect",
+      "stem": "There is little ______ of finding survivors after three days.",
+      "options": {
+        "A": "penalty",
+        "B": "surplus",
+        "C": "deficit",
+        "D": "prospect"
+      },
+      "answer": "D",
+      "chosen": "B",
+      "correct": false,
+      "batch": 6,
+      "retest": true,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 84,
+      "word": "alleviate",
+      "stem": "These measures should ______ pressure on the health system.",
+      "options": {
+        "A": "exacerbate",
+        "B": "impose",
+        "C": "alleviate",
+        "D": "exploit"
+      },
+      "answer": "C",
+      "chosen": "B",
+      "correct": false,
+      "batch": 6,
+      "retest": true,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 85,
+      "word": "brazen",
+      "stem": "He told a ______ lie, right in front of the people who knew the truth.",
+      "options": {
+        "A": "reluctant",
+        "B": "mutual",
+        "C": "obsolete",
+        "D": "brazen"
+      },
+      "answer": "D",
+      "chosen": "B",
+      "correct": false,
+      "batch": 6,
+      "retest": true,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 86,
+      "word": "compliance",
+      "stem": "All staff must be in ______ with the new data rules by June.",
+      "options": {
+        "A": "surplus",
+        "B": "compliance",
+        "C": "penalty",
+        "D": "revenue"
+      },
+      "answer": "B",
+      "chosen": "A",
+      "correct": false,
+      "batch": 6,
+      "retest": true,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 87,
+      "word": "glacier",
+      "stem": "The ______ is melting faster than scientists expected.",
+      "options": {
+        "A": "surplus",
+        "B": "barista",
+        "C": "glacier",
+        "D": "revenue"
+      },
+      "answer": "C",
+      "chosen": "B",
+      "correct": false,
+      "batch": 6,
+      "retest": true,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 88,
+      "word": "infrastructure",
+      "stem": "Bad ______ makes it hard for goods to reach remote villages.",
+      "options": {
+        "A": "incentive",
+        "B": "welfare",
+        "C": "bureaucracy",
+        "D": "infrastructure"
+      },
+      "answer": "D",
+      "chosen": "A",
+      "correct": false,
+      "batch": 6,
+      "retest": true,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 89,
+      "word": "intrigued",
+      "stem": "She was ______ by the odd pattern of lights on the horizon.",
+      "options": {
+        "A": "obsolete",
+        "B": "mutual",
+        "C": "intrigued",
+        "D": "rigid"
+      },
+      "answer": "C",
+      "chosen": "D",
+      "correct": false,
+      "batch": 6,
+      "retest": true,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 90,
+      "word": "malware",
+      "stem": "The download secretly installed ______ on his laptop.",
+      "options": {
+        "A": "malware",
+        "B": "infrastructure",
+        "C": "surplus",
+        "D": "habitat"
+      },
+      "answer": "A",
+      "chosen": "B",
+      "correct": false,
+      "batch": 6,
       "retest": true,
       "at": "2026-12-29"
     }
