@@ -3,7 +3,7 @@
   "updated_at": "2026-12-29T10:00:00+08:00",
   "config": {
     "batch_size_words": 15,
-    "current_batch": 7
+    "current_batch": 8
   },
   "words": {
     "abandon": {
@@ -47,12 +47,14 @@
       "qids": []
     },
     "abolish": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-29",
+      "qids": [
+        91
+      ]
     },
     "abound": {
       "status": "new",
@@ -87,12 +89,14 @@
       "qids": []
     },
     "absorb": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-29",
+      "qids": [
+        92
+      ]
     },
     "abstract": {
       "status": "new",
@@ -279,12 +283,14 @@
       "qids": []
     },
     "accumulate": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-29",
+      "qids": [
+        93
+      ]
     },
     "accumulation": {
       "status": "new",
@@ -327,12 +333,14 @@
       "qids": []
     },
     "acknowledge": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-29",
+      "qids": [
+        94
+      ]
     },
     "acoustic": {
       "status": "new",
@@ -471,12 +479,14 @@
       "qids": []
     },
     "adequate": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-29",
+      "qids": [
+        95
+      ]
     },
     "adhere": {
       "status": "new",
@@ -658,12 +668,14 @@
       "qids": []
     },
     "adverse": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-29",
+      "qids": [
+        96
+      ]
     },
     "advertise": {
       "status": "new",
@@ -1518,12 +1530,14 @@
       "qids": []
     },
     "anticipate": {
-      "status": "new",
-      "asked": 0,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 1,
+      "correct": 1,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-29",
+      "qids": [
+        97
+      ]
     },
     "anticipation": {
       "status": "new",
@@ -2094,12 +2108,14 @@
       "qids": []
     },
     "assess": {
-      "status": "new",
-      "asked": 0,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 1,
+      "correct": 1,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-29",
+      "qids": [
+        98
+      ]
     },
     "assessment": {
       "status": "new",
@@ -2294,12 +2310,14 @@
       "qids": []
     },
     "attain": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-29",
+      "qids": [
+        99
+      ]
     },
     "attainable": {
       "status": "new",
@@ -8745,12 +8763,14 @@
       "qids": []
     },
     "derive": {
-      "status": "new",
-      "asked": 0,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 1,
+      "correct": 1,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-29",
+      "qids": [
+        100
+      ]
     },
     "descend": {
       "status": "new",
@@ -9180,12 +9200,14 @@
       "qids": []
     },
     "diminish": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-29",
+      "qids": [
+        101
+      ]
     },
     "dinosaur": {
       "status": "new",
@@ -10756,12 +10778,14 @@
       "qids": []
     },
     "emerge": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-29",
+      "qids": [
+        102
+      ]
     },
     "emergence": {
       "status": "new",
@@ -11686,12 +11710,14 @@
       "qids": []
     },
     "exceed": {
-      "status": "new",
-      "asked": 0,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 1,
+      "correct": 1,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-29",
+      "qids": [
+        103
+      ]
     },
     "exceeded": {
       "status": "new",
@@ -12321,12 +12347,14 @@
       "qids": []
     },
     "facilitate": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-29",
+      "qids": [
+        104
+      ]
     },
     "facsimile": {
       "status": "new",
@@ -16314,12 +16342,14 @@
       "qids": []
     },
     "impose": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-29",
+      "qids": [
+        105
+      ]
     },
     "impoverished": {
       "status": "new",
@@ -33909,6 +33939,44 @@
     },
     {
       "id": 7,
+      "status": "closed",
+      "qids": [
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "words": [
+        "abolish",
+        "absorb",
+        "accumulate",
+        "acknowledge",
+        "adequate",
+        "adverse",
+        "anticipate",
+        "assess",
+        "attain",
+        "derive",
+        "diminish",
+        "emerge",
+        "exceed",
+        "facilitate",
+        "impose"
+      ]
+    },
+    {
+      "id": 8,
       "status": "open",
       "qids": [],
       "words": []
@@ -35398,6 +35466,246 @@
       "correct": false,
       "batch": 6,
       "retest": true,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 91,
+      "word": "abolish",
+      "stem": "The country finally decided to ______ the death penalty.",
+      "options": {
+        "A": "abolish",
+        "B": "allocate",
+        "C": "integrate",
+        "D": "exploit"
+      },
+      "answer": "A",
+      "chosen": "C",
+      "correct": false,
+      "batch": 7,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 92,
+      "word": "absorb",
+      "stem": "Plants ______ water through their roots.",
+      "options": {
+        "A": "abolish",
+        "B": "impose",
+        "C": "exploit",
+        "D": "absorb"
+      },
+      "answer": "D",
+      "chosen": "A",
+      "correct": false,
+      "batch": 7,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 93,
+      "word": "accumulate",
+      "stem": "Dust began to ______ on the old books.",
+      "options": {
+        "A": "abolish",
+        "B": "integrate",
+        "C": "accumulate",
+        "D": "impose"
+      },
+      "answer": "C",
+      "chosen": "A",
+      "correct": false,
+      "batch": 7,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 94,
+      "word": "acknowledge",
+      "stem": "She refused to ______ that she had made a mistake.",
+      "options": {
+        "A": "abolish",
+        "B": "impose",
+        "C": "abandon",
+        "D": "acknowledge"
+      },
+      "answer": "D",
+      "chosen": "B",
+      "correct": false,
+      "batch": 7,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 95,
+      "word": "adequate",
+      "stem": "The room was small but ______ for one person.",
+      "options": {
+        "A": "obsolete",
+        "B": "mutual",
+        "C": "adequate",
+        "D": "rigid"
+      },
+      "answer": "C",
+      "chosen": "B",
+      "correct": false,
+      "batch": 7,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 96,
+      "word": "adverse",
+      "stem": "The drug may have ______ effects on the liver.",
+      "options": {
+        "A": "obsolete",
+        "B": "mutual",
+        "C": "concise",
+        "D": "adverse"
+      },
+      "answer": "D",
+      "chosen": "B",
+      "correct": false,
+      "batch": 7,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 97,
+      "word": "anticipate",
+      "stem": "We didn't ______ so many people turning up.",
+      "options": {
+        "A": "abolish",
+        "B": "impose",
+        "C": "anticipate",
+        "D": "neglect"
+      },
+      "answer": "C",
+      "chosen": "C",
+      "correct": true,
+      "batch": 7,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 98,
+      "word": "assess",
+      "stem": "Teachers ______ students' progress at the end of each term.",
+      "options": {
+        "A": "abolish",
+        "B": "assess",
+        "C": "impose",
+        "D": "exploit"
+      },
+      "answer": "B",
+      "chosen": "B",
+      "correct": true,
+      "batch": 7,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 99,
+      "word": "attain",
+      "stem": "She worked hard to ______ her goal of becoming a doctor.",
+      "options": {
+        "A": "abolish",
+        "B": "impose",
+        "C": "attain",
+        "D": "neglect"
+      },
+      "answer": "C",
+      "chosen": "A",
+      "correct": false,
+      "batch": 7,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 100,
+      "word": "derive",
+      "stem": "Many modern medicines ______ from plants.",
+      "options": {
+        "A": "abolish",
+        "B": "derive",
+        "C": "impose",
+        "D": "neglect"
+      },
+      "answer": "B",
+      "chosen": "B",
+      "correct": true,
+      "batch": 7,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 101,
+      "word": "diminish",
+      "stem": "Nothing could ______ his enthusiasm for the project.",
+      "options": {
+        "A": "abolish",
+        "B": "impose",
+        "C": "diminish",
+        "D": "exploit"
+      },
+      "answer": "C",
+      "chosen": "A",
+      "correct": false,
+      "batch": 7,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 102,
+      "word": "emerge",
+      "stem": "New evidence may ______ during the trial.",
+      "options": {
+        "A": "abolish",
+        "B": "impose",
+        "C": "derive",
+        "D": "emerge"
+      },
+      "answer": "D",
+      "chosen": "C",
+      "correct": false,
+      "batch": 7,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 103,
+      "word": "exceed",
+      "stem": "The cost must not ______ one thousand dollars.",
+      "options": {
+        "A": "abolish",
+        "B": "exceed",
+        "C": "impose",
+        "D": "diminish"
+      },
+      "answer": "B",
+      "chosen": "B",
+      "correct": true,
+      "batch": 7,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 104,
+      "word": "facilitate",
+      "stem": "The new software is designed to ______ communication between teams.",
+      "options": {
+        "A": "abolish",
+        "B": "impose",
+        "C": "facilitate",
+        "D": "neglect"
+      },
+      "answer": "C",
+      "chosen": "B",
+      "correct": false,
+      "batch": 7,
+      "at": "2026-12-29"
+    },
+    {
+      "qid": 105,
+      "word": "impose",
+      "stem": "The court decided to ______ a heavy fine on the company.",
+      "options": {
+        "A": "impose",
+        "B": "abolish",
+        "C": "facilitate",
+        "D": "neglect"
+      },
+      "answer": "A",
+      "chosen": "C",
+      "correct": false,
+      "batch": 7,
       "at": "2026-12-29"
     }
   ]
