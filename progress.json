@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T18:00:00+08:00",
+  "updated_at": "2026-12-30T19:00:00+08:00",
   "config": {
     "batch_size_words": 15,
-    "current_batch": 11
+    "current_batch": 12
   },
   "words": {
     "abandon": {
@@ -17768,12 +17768,14 @@
       "qids": []
     },
     "involve": {
-      "status": "new",
-      "asked": 0,
+      "status": "studied",
+      "asked": 1,
       "correct": 0,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        157
+      ]
     },
     "involvement": {
       "status": "new",
@@ -21520,12 +21522,14 @@
       "qids": []
     },
     "observe": {
-      "status": "new",
-      "asked": 0,
+      "status": "studied",
+      "asked": 1,
       "correct": 0,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        160
+      ]
     },
     "obsession": {
       "status": "new",
@@ -21602,12 +21606,14 @@
       "qids": []
     },
     "occur": {
-      "status": "new",
-      "asked": 0,
+      "status": "studied",
+      "asked": 1,
       "correct": 0,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        161
+      ]
     },
     "odd": {
       "status": "new",
@@ -25383,12 +25389,14 @@
       "qids": []
     },
     "refer": {
-      "status": "new",
-      "asked": 0,
+      "status": "studied",
+      "asked": 1,
       "correct": 0,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        154
+      ]
     },
     "referee": {
       "status": "new",
@@ -34030,20 +34038,24 @@
       "qids": []
     },
     "identify": {
-      "status": "new",
-      "asked": 0,
+      "status": "studied",
+      "asked": 1,
       "correct": 0,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        164
+      ]
     },
     "improve": {
-      "status": "new",
-      "asked": 0,
+      "status": "studied",
+      "asked": 1,
       "correct": 0,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        165
+      ]
     },
     "include": {
       "status": "new",
@@ -34070,12 +34082,14 @@
       "qids": []
     },
     "maintain": {
-      "status": "new",
-      "asked": 0,
+      "status": "studied",
+      "asked": 1,
       "correct": 0,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        156
+      ]
     },
     "manage": {
       "status": "new",
@@ -34086,44 +34100,54 @@
       "qids": []
     },
     "measure": {
-      "status": "new",
-      "asked": 0,
+      "status": "studied",
+      "asked": 1,
       "correct": 0,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        158
+      ]
     },
     "mention": {
-      "status": "new",
-      "asked": 0,
+      "status": "studied",
+      "asked": 1,
       "correct": 0,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        159
+      ]
     },
     "prevent": {
-      "status": "new",
-      "asked": 0,
+      "status": "studied",
+      "asked": 1,
       "correct": 0,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        162
+      ]
     },
     "produce": {
-      "status": "new",
-      "asked": 0,
+      "status": "studied",
+      "asked": 1,
       "correct": 0,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        163
+      ]
     },
     "provide": {
-      "status": "new",
-      "asked": 0,
+      "status": "studied",
+      "asked": 1,
       "correct": 0,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        151
+      ]
     },
     "recognise": {
       "status": "new",
@@ -34134,20 +34158,24 @@
       "qids": []
     },
     "recommend": {
-      "status": "new",
-      "asked": 0,
+      "status": "studied",
+      "asked": 1,
       "correct": 0,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        152
+      ]
     },
     "reduce": {
-      "status": "new",
-      "asked": 0,
+      "status": "studied",
+      "asked": 1,
       "correct": 0,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        153
+      ]
     },
     "require": {
       "status": "new",
@@ -34158,12 +34186,14 @@
       "qids": []
     },
     "respond": {
-      "status": "new",
-      "asked": 0,
+      "status": "studied",
+      "asked": 1,
       "correct": 0,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        155
+      ]
     },
     "suggest": {
       "status": "new",
@@ -34589,6 +34619,44 @@
     },
     {
       "id": 11,
+      "status": "closed",
+      "qids": [
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165
+      ],
+      "words": [
+        "provide",
+        "recommend",
+        "reduce",
+        "refer",
+        "respond",
+        "maintain",
+        "involve",
+        "measure",
+        "mention",
+        "observe",
+        "occur",
+        "prevent",
+        "produce",
+        "identify",
+        "improve"
+      ]
+    },
+    {
+      "id": 12,
       "status": "open",
       "qids": [],
       "words": []
@@ -37051,6 +37119,216 @@
       "batch": 10,
       "at": "2026-12-30",
       "studied": true
+    },
+    {
+      "qid": 151,
+      "word": "provide",
+      "stem": "The school provides free meals for all students.",
+      "options": {},
+      "answer": "provide",
+      "chosen": null,
+      "correct": null,
+      "studied": true,
+      "batch": 11,
+      "at": "2026-12-30",
+      "meaning": "提供、供给",
+      "collocation": "provide sb with sth / provide sth for sb"
+    },
+    {
+      "qid": 152,
+      "word": "recommend",
+      "stem": "I recommend booking the tickets early.",
+      "options": {},
+      "answer": "recommend",
+      "chosen": null,
+      "correct": null,
+      "studied": true,
+      "batch": 11,
+      "at": "2026-12-30",
+      "meaning": "推荐、建议",
+      "collocation": "后接动名词或 that 从句，不接 to do"
+    },
+    {
+      "qid": 153,
+      "word": "reduce",
+      "stem": "The factory has reduced waste by 40 percent.",
+      "options": {},
+      "answer": "reduce",
+      "chosen": null,
+      "correct": null,
+      "studied": true,
+      "batch": 11,
+      "at": "2026-12-30",
+      "meaning": "减少、降低",
+      "collocation": "reduce sth by 幅度 / to 具体值"
+    },
+    {
+      "qid": 154,
+      "word": "refer",
+      "stem": "Please refer to page ten for details.",
+      "options": {},
+      "answer": "refer",
+      "chosen": null,
+      "correct": null,
+      "studied": true,
+      "batch": 11,
+      "at": "2026-12-30",
+      "meaning": "提到、参考",
+      "collocation": "refer to 高频短语动词"
+    },
+    {
+      "qid": 155,
+      "word": "respond",
+      "stem": "She responded to the offer within a day.",
+      "options": {},
+      "answer": "respond",
+      "chosen": null,
+      "correct": null,
+      "studied": true,
+      "batch": 11,
+      "at": "2026-12-30",
+      "meaning": "回应、答复",
+      "collocation": "respond to sth，比 answer 正式"
+    },
+    {
+      "qid": 156,
+      "word": "maintain",
+      "stem": "The two countries have maintained close ties for decades.",
+      "options": {},
+      "answer": "maintain",
+      "chosen": null,
+      "correct": null,
+      "studied": true,
+      "batch": 11,
+      "at": "2026-12-30",
+      "meaning": "维持、保持；坚持认为",
+      "collocation": "maintain relations / maintain that"
+    },
+    {
+      "qid": 157,
+      "word": "involve",
+      "stem": "The job involves a lot of travelling.",
+      "options": {},
+      "answer": "involve",
+      "chosen": null,
+      "correct": null,
+      "studied": true,
+      "batch": 11,
+      "at": "2026-12-30",
+      "meaning": "涉及、需要、使参与",
+      "collocation": "后接名词或动名词"
+    },
+    {
+      "qid": 158,
+      "word": "measure",
+      "stem": "We measured the length of the room.",
+      "options": {},
+      "answer": "measure",
+      "chosen": null,
+      "correct": null,
+      "studied": true,
+      "batch": 11,
+      "at": "2026-12-30",
+      "meaning": "测量；措施（名词 measures）",
+      "collocation": "take measures to do"
+    },
+    {
+      "qid": 159,
+      "word": "mention",
+      "stem": "He mentioned that he might be late.",
+      "options": {},
+      "answer": "mention",
+      "chosen": null,
+      "correct": null,
+      "studied": true,
+      "batch": 11,
+      "at": "2026-12-30",
+      "meaning": "提到、说起",
+      "collocation": "接名词或 that 从句"
+    },
+    {
+      "qid": 160,
+      "word": "observe",
+      "stem": "Scientists observed the birds for several months.",
+      "options": {},
+      "answer": "observe",
+      "chosen": null,
+      "correct": null,
+      "studied": true,
+      "batch": 11,
+      "at": "2026-12-30",
+      "meaning": "观察；遵守",
+      "collocation": "observe the rules"
+    },
+    {
+      "qid": 161,
+      "word": "occur",
+      "stem": "The accident occurred at midnight.",
+      "options": {},
+      "answer": "occur",
+      "chosen": null,
+      "correct": null,
+      "studied": true,
+      "batch": 11,
+      "at": "2026-12-30",
+      "meaning": "发生；突然想到",
+      "collocation": "It occurred to me that...；过去式 occurred"
+    },
+    {
+      "qid": 162,
+      "word": "prevent",
+      "stem": "Vaccines prevent serious illness.",
+      "options": {},
+      "answer": "prevent",
+      "chosen": null,
+      "correct": null,
+      "studied": true,
+      "batch": 11,
+      "at": "2026-12-30",
+      "meaning": "阻止、预防",
+      "collocation": "prevent sb from doing sth"
+    },
+    {
+      "qid": 163,
+      "word": "produce",
+      "stem": "The region produces most of the country's coffee.",
+      "options": {},
+      "answer": "produce",
+      "chosen": null,
+      "correct": null,
+      "studied": true,
+      "batch": 11,
+      "at": "2026-12-30",
+      "meaning": "生产、产出",
+      "collocation": "名词 product / production"
+    },
+    {
+      "qid": 164,
+      "word": "identify",
+      "stem": "Police identified the suspect from the CCTV footage.",
+      "options": {},
+      "answer": "identify",
+      "chosen": null,
+      "correct": null,
+      "studied": true,
+      "batch": 11,
+      "at": "2026-12-30",
+      "meaning": "识别、确认",
+      "collocation": "identify A with B 把 A 等同于 B"
+    },
+    {
+      "qid": 165,
+      "word": "improve",
+      "stem": "Her English improved a lot this year.",
+      "options": {},
+      "answer": "improve",
+      "chosen": null,
+      "correct": null,
+      "studied": true,
+      "batch": 11,
+      "at": "2026-12-30",
+      "meaning": "改善、提高",
+      "collocation": "名词 improvement"
     }
   ]
 }
