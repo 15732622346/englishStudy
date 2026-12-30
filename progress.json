@@ -3,7 +3,7 @@
   "updated_at": "2026-12-30T10:00:00+08:00",
   "config": {
     "batch_size_words": 15,
-    "current_batch": 9
+    "current_batch": 10
   },
   "words": {
     "abandon": {
@@ -527,12 +527,14 @@
       "qids": []
     },
     "adjust": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-30",
+      "qids": [
+        135
+      ]
     },
     "administer": {
       "status": "new",
@@ -1149,12 +1151,14 @@
       "qids": []
     },
     "alter": {
-      "status": "new",
-      "asked": 0,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 1,
+      "correct": 1,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        121
+      ]
     },
     "alternate": {
       "status": "new",
@@ -8258,12 +8262,14 @@
       "qids": []
     },
     "decline": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-30",
+      "qids": [
+        133
+      ]
     },
     "declining": {
       "status": "new",
@@ -8413,12 +8419,14 @@
       ]
     },
     "define": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-30",
+      "qids": [
+        134
+      ]
     },
     "definite": {
       "status": "new",
@@ -8645,12 +8653,14 @@
       "qids": []
     },
     "deny": {
-      "status": "new",
-      "asked": 0,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 1,
+      "correct": 1,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        132
+      ]
     },
     "depart": {
       "status": "new",
@@ -33738,84 +33748,104 @@
       "qids": []
     },
     "assume": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-30",
+      "qids": [
+        122
+      ]
     },
     "aware": {
-      "status": "new",
-      "asked": 0,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 1,
+      "correct": 1,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        123
+      ]
     },
     "capable": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-30",
+      "qids": [
+        124
+      ]
     },
     "challenge": {
-      "status": "new",
-      "asked": 0,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 1,
+      "correct": 1,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        125
+      ]
     },
     "complex": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-30",
+      "qids": [
+        126
+      ]
     },
     "conduct": {
-      "status": "new",
-      "asked": 0,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 1,
+      "correct": 1,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        127
+      ]
     },
     "consider": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-30",
+      "qids": [
+        128
+      ]
     },
     "constant": {
-      "status": "new",
-      "asked": 0,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 1,
+      "correct": 1,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        129
+      ]
     },
     "deliver": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-30",
+      "qids": [
+        130
+      ]
     },
     "demand": {
-      "status": "new",
-      "asked": 0,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 1,
+      "correct": 1,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        131
+      ]
     },
     "appeal": {
       "status": "new",
@@ -34453,6 +34483,44 @@
     },
     {
       "id": 9,
+      "status": "closed",
+      "qids": [
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135
+      ],
+      "words": [
+        "alter",
+        "assume",
+        "aware",
+        "capable",
+        "challenge",
+        "complex",
+        "conduct",
+        "consider",
+        "constant",
+        "deliver",
+        "demand",
+        "deny",
+        "decline",
+        "define",
+        "adjust"
+      ]
+    },
+    {
+      "id": 10,
       "status": "open",
       "qids": [],
       "words": []
@@ -36422,6 +36490,246 @@
       "chosen": "A",
       "correct": true,
       "batch": 8,
+      "at": "2026-12-30"
+    },
+    {
+      "qid": 121,
+      "word": "alter",
+      "stem": "A few small changes could ______ the whole result.",
+      "options": {
+        "A": "abolish",
+        "B": "impose",
+        "C": "neglect",
+        "D": "alter"
+      },
+      "answer": "D",
+      "chosen": "D",
+      "correct": true,
+      "batch": 9,
+      "at": "2026-12-30"
+    },
+    {
+      "qid": 122,
+      "word": "assume",
+      "stem": "Let's ______ the meeting starts at nine and plan around that.",
+      "options": {
+        "A": "abolish",
+        "B": "assume",
+        "C": "impose",
+        "D": "neglect"
+      },
+      "answer": "B",
+      "chosen": "D",
+      "correct": false,
+      "batch": 9,
+      "at": "2026-12-30"
+    },
+    {
+      "qid": 123,
+      "word": "aware",
+      "stem": "Most people are not ______ of how much water a shower uses.",
+      "options": {
+        "A": "obsolete",
+        "B": "mutual",
+        "C": "aware",
+        "D": "rigid"
+      },
+      "answer": "C",
+      "chosen": "C",
+      "correct": true,
+      "batch": 9,
+      "at": "2026-12-30"
+    },
+    {
+      "qid": 124,
+      "word": "capable",
+      "stem": "She is ______ of handling the project alone.",
+      "options": {
+        "A": "reluctant",
+        "B": "mutual",
+        "C": "obsolete",
+        "D": "capable"
+      },
+      "answer": "D",
+      "chosen": "B",
+      "correct": false,
+      "batch": 9,
+      "at": "2026-12-30"
+    },
+    {
+      "qid": 125,
+      "word": "challenge",
+      "stem": "Learning a new language is a ______, but it is worth it.",
+      "options": {
+        "A": "challenge",
+        "B": "surplus",
+        "C": "deficit",
+        "D": "penalty"
+      },
+      "answer": "A",
+      "chosen": "A",
+      "correct": true,
+      "batch": 9,
+      "at": "2026-12-30"
+    },
+    {
+      "qid": 126,
+      "word": "complex",
+      "stem": "The problem is more ______ than it first appears.",
+      "options": {
+        "A": "obsolete",
+        "B": "mutual",
+        "C": "complex",
+        "D": "rigid"
+      },
+      "answer": "C",
+      "chosen": "A",
+      "correct": false,
+      "batch": 9,
+      "at": "2026-12-30"
+    },
+    {
+      "qid": 127,
+      "word": "conduct",
+      "stem": "The team will ______ a survey of local residents.",
+      "options": {
+        "A": "abolish",
+        "B": "conduct",
+        "C": "impose",
+        "D": "neglect"
+      },
+      "answer": "B",
+      "chosen": "B",
+      "correct": true,
+      "batch": 9,
+      "at": "2026-12-30"
+    },
+    {
+      "qid": 128,
+      "word": "consider",
+      "stem": "We should ______ all the options before deciding.",
+      "options": {
+        "A": "consider",
+        "B": "abolish",
+        "C": "impose",
+        "D": "neglect"
+      },
+      "answer": "A",
+      "chosen": "B",
+      "correct": false,
+      "batch": 9,
+      "at": "2026-12-30"
+    },
+    {
+      "qid": 129,
+      "word": "constant",
+      "stem": "The ______ noise from the building site made it hard to work.",
+      "options": {
+        "A": "obsolete",
+        "B": "mutual",
+        "C": "constant",
+        "D": "concise"
+      },
+      "answer": "C",
+      "chosen": "C",
+      "correct": true,
+      "batch": 9,
+      "at": "2026-12-30"
+    },
+    {
+      "qid": 130,
+      "word": "deliver",
+      "stem": "The company promises to ______ the goods within two days.",
+      "options": {
+        "A": "abolish",
+        "B": "impose",
+        "C": "neglect",
+        "D": "deliver"
+      },
+      "answer": "D",
+      "chosen": "A",
+      "correct": false,
+      "batch": 9,
+      "at": "2026-12-30"
+    },
+    {
+      "qid": 131,
+      "word": "demand",
+      "stem": "There is growing ______ for electric cars in the city.",
+      "options": {
+        "A": "demand",
+        "B": "surplus",
+        "C": "deficit",
+        "D": "penalty"
+      },
+      "answer": "A",
+      "chosen": "A",
+      "correct": true,
+      "batch": 9,
+      "at": "2026-12-30"
+    },
+    {
+      "qid": 132,
+      "word": "deny",
+      "stem": "He continues to ______ any involvement in the scandal.",
+      "options": {
+        "A": "deny",
+        "B": "abolish",
+        "C": "impose",
+        "D": "neglect"
+      },
+      "answer": "A",
+      "chosen": "A",
+      "correct": true,
+      "batch": 9,
+      "at": "2026-12-30"
+    },
+    {
+      "qid": 133,
+      "word": "decline",
+      "stem": "Sales began to ______ after the price increase.",
+      "options": {
+        "A": "abolish",
+        "B": "impose",
+        "C": "deliver",
+        "D": "decline"
+      },
+      "answer": "D",
+      "chosen": "B",
+      "correct": false,
+      "batch": 9,
+      "at": "2026-12-30"
+    },
+    {
+      "qid": 134,
+      "word": "define",
+      "stem": "It is hard to ______ success in a single sentence.",
+      "options": {
+        "A": "abolish",
+        "B": "impose",
+        "C": "define",
+        "D": "deliver"
+      },
+      "answer": "C",
+      "chosen": "B",
+      "correct": false,
+      "batch": 9,
+      "at": "2026-12-30"
+    },
+    {
+      "qid": 135,
+      "word": "adjust",
+      "stem": "It took her a while to ______ to the new climate.",
+      "options": {
+        "A": "adjust",
+        "B": "abolish",
+        "C": "impose",
+        "D": "neglect"
+      },
+      "answer": "A",
+      "chosen": "B",
+      "correct": false,
+      "batch": 9,
       "at": "2026-12-30"
     }
   ]
