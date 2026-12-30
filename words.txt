@@ -36,6 +36,7 @@ accumulate
 accumulation
 accuracy
 ache
+achieve
 achievement
 acid
 acknowledge
@@ -90,6 +91,7 @@ aeroplane
 aerospace
 aesthetic
 affair
+affect
 affection
 affluent
 afield
@@ -199,16 +201,19 @@ anyhow
 aperture
 apparatus
 apparent
+appeal
 appealing
 appetite
 applaud
 appliance
 applicant
 applications
+apply
 appoint
 appointment
 appraisal
 appreciate
+appropriate
 approve
 approximate
 apt
@@ -226,6 +231,7 @@ arctic
 are
 argue
 arid
+arise
 arithmetic
 armor
 aroma
@@ -266,6 +272,7 @@ assimilate
 assimilation
 assist
 associate
+assume
 assumption
 assurance
 assure
@@ -284,6 +291,7 @@ atomic
 attach
 attain
 attainable
+attempt
 attendance
 attentive
 attitude
@@ -307,12 +315,15 @@ autonomy
 autumn
 avail
 availability
+available
 avalanche
 avenge
 avenue
 aviation
 avid
+avoid
 awake
+aware
 awareness
 awe
 awful
@@ -543,6 +554,7 @@ cantonese
 canvas
 canyon
 capability
+capable
 caps
 capsule
 captive
@@ -596,6 +608,7 @@ certify
 cervical
 chairperson
 chalk
+challenge
 challenged
 chamber
 chameleon
@@ -748,6 +761,7 @@ complain
 complaining
 complaint
 complementary
+complex
 complexity
 compliance
 complicate
@@ -772,6 +786,7 @@ concentrated
 concentration
 conception
 conceptual
+concern
 concerning
 concession
 concise
@@ -784,6 +799,7 @@ condensation
 conditioner
 conditions
 condone
+conduct
 conductive
 cones
 confident
@@ -817,6 +833,7 @@ consequential
 consequently
 conservation
 conserve
+consider
 considerable
 consideration
 considered
@@ -826,6 +843,7 @@ consistent
 consolation
 consolidation
 consortium
+constant
 constituent
 constitute
 constitution
@@ -838,6 +856,7 @@ consult
 consultant
 consumption
 contacts
+contain
 containers
 contaminate
 contemplate
@@ -860,6 +879,7 @@ contrast
 contribute
 contribution
 contrived
+control
 controversial
 controversy
 convection
@@ -932,6 +952,7 @@ craving
 crawl
 crawling
 creamy
+create
 creation
 creative
 creature
@@ -1015,6 +1036,7 @@ deceit
 deceive
 decent
 deception
+decide
 decimal
 decipher
 decisive
@@ -1054,7 +1076,9 @@ delicate
 delight
 delinquency
 delinquent
+deliver
 delta
+demand
 demanding
 democracy
 democratic
@@ -1086,6 +1110,7 @@ deputy
 derelict
 derive
 descend
+describe
 desert
 desirable
 desk
@@ -1109,6 +1134,7 @@ detour
 detract
 detrimental
 devastating
+develop
 devil
 devise
 devote
@@ -1385,6 +1411,7 @@ enroll
 enrolment
 enslave
 ensue
+ensure
 entail
 enterprise
 entertain
@@ -1485,6 +1512,7 @@ experiment
 experts
 expire
 expiry
+explain
 explanation
 explicit
 explicitly
@@ -1503,6 +1531,7 @@ export
 expose
 exposed
 exposure
+express
 expressive
 extend
 extension
@@ -1996,6 +2025,7 @@ ideal
 identical
 identifiable
 identification
+identify
 ignorance
 ignorant
 ignore
@@ -2031,6 +2061,7 @@ impoverished
 impress
 impression
 impressive
+improve
 improvement
 impulse
 inaccurate
@@ -2041,6 +2072,7 @@ incentive
 inches
 incision
 inclination
+include
 inclusion
 inclusive
 incoming
@@ -2049,6 +2081,7 @@ inconsistency
 inconsistent
 incorporate
 incorrect
+increase
 increasingly
 incredible
 incredibly
@@ -2079,6 +2112,7 @@ infiltrate
 inflate
 inflation
 inflict
+influence
 influential
 influenza
 inform
@@ -2391,6 +2425,7 @@ magnificent
 magnifying
 magnitude
 mainstream
+maintain
 maintenance
 malevolent
 malfunction
@@ -2399,6 +2434,7 @@ malleable
 malt
 malware
 mammal
+manage
 managerial
 mandarin
 manifest
@@ -2449,6 +2485,7 @@ meaningful
 meantime
 meanwhile
 measles
+measure
 measured
 measurement
 mechanic
@@ -2468,6 +2505,7 @@ memorandum
 menace
 mend
 mentally
+mention
 mentor
 merchandise
 merchandising
@@ -2980,6 +3018,7 @@ pretentious
 prevail
 prevalence
 prevalent
+prevent
 preventative
 prevents
 prey
@@ -3008,6 +3047,7 @@ processing
 procession
 processor
 proclaim
+produce
 produces
 productive
 productivity
@@ -3051,6 +3091,7 @@ protocol
 prototype
 proudly
 provenance
+provide
 provision
 provocative
 prowess
@@ -3126,7 +3167,9 @@ recipe
 recipient
 reckon
 reclaim
+recognise
 recognition
+recommend
 recommendation
 reconstruction
 recourse
@@ -3142,6 +3185,7 @@ recurrent
 recycle
 redesign
 redevelopment
+reduce
 reduction
 redundant
 reef
@@ -3225,6 +3269,7 @@ reptile
 republic
 reputable
 reputation
+require
 requirement
 requisite
 rescue
@@ -3249,6 +3294,7 @@ respectful
 respective
 respiration
 respiratory
+respond
 respondent
 restore
 restrain
@@ -3729,6 +3775,7 @@ sudden
 suffer
 suffice
 sufficient
+suggest
 suicidal
 suitable
 suitcase
@@ -3746,7 +3793,9 @@ supervisor
 supper
 supplement
 supplementary
+support
 supportive
+suppose
 suppress
 suppression
 surf
@@ -3935,6 +3984,7 @@ trap
 travels
 treadmill
 treasure
+treat
 treatise
 trek
 tremble
@@ -4000,6 +4050,7 @@ underline
 underlying
 undermine
 underneath
+understand
 understandable
 undertake
 underwent

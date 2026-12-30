@@ -33736,6 +33736,414 @@
       "wrong": 0,
       "last_seen": null,
       "qids": []
+    },
+    "assume": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "aware": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "capable": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "challenge": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "complex": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "conduct": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "consider": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "constant": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "deliver": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "demand": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "appeal": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "appropriate": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "arise": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "achieve": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "affect": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "apply": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "attempt": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "available": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "avoid": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "concern": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "contain": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "control": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "create": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "decide": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "describe": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "develop": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "ensure": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "explain": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "express": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "identify": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "improve": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "include": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "increase": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "influence": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "maintain": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "manage": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "measure": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "mention": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "prevent": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "produce": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "provide": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "recognise": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "recommend": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "reduce": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "require": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "respond": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "suggest": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "support": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "suppose": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "treat": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
+    },
+    "understand": {
+      "status": "new",
+      "asked": 0,
+      "correct": 0,
+      "wrong": 0,
+      "last_seen": null,
+      "qids": []
     }
   },
   "batches": [
