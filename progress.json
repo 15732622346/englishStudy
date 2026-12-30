@@ -1,18 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T10:00:00+08:00",
+  "updated_at": "2026-12-30T10:00:00+08:00",
   "config": {
     "batch_size_words": 15,
-    "current_batch": 8
+    "current_batch": 9
   },
   "words": {
     "abandon": {
-      "status": "new",
-      "asked": 0,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 1,
+      "correct": 1,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        114
+      ]
     },
     "abandoned": {
       "status": "new",
@@ -195,12 +197,14 @@
       "qids": []
     },
     "accommodate": {
-      "status": "new",
-      "asked": 0,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 1,
+      "correct": 1,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        116
+      ]
     },
     "accommodation": {
       "status": "new",
@@ -243,12 +247,14 @@
       "qids": []
     },
     "accountability": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-30",
+      "qids": [
+        117
+      ]
     },
     "accountancy": {
       "status": "new",
@@ -4066,12 +4072,14 @@
       "qids": []
     },
     "bureaucracy": {
-      "status": "new",
-      "asked": 0,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 1,
+      "correct": 1,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        119
+      ]
     },
     "burglar": {
       "status": "new",
@@ -6902,12 +6910,14 @@
       "qids": []
     },
     "contradict": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-30",
+      "qids": [
+        115
+      ]
     },
     "contradiction": {
       "status": "new",
@@ -17259,12 +17269,14 @@
       "qids": []
     },
     "integrity": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-30",
+      "qids": [
+        118
+      ]
     },
     "intellectual": {
       "status": "new",
@@ -21526,12 +21538,14 @@
       "qids": []
     },
     "obtain": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-30",
+      "qids": [
+        106
+      ]
     },
     "occasion": {
       "status": "new",
@@ -22726,12 +22740,14 @@
       "qids": []
     },
     "perceive": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-30",
+      "qids": [
+        107
+      ]
     },
     "percentage": {
       "status": "new",
@@ -24767,12 +24783,14 @@
       "qids": []
     },
     "pursue": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-30",
+      "qids": [
+        112
+      ]
     },
     "pursuit": {
       "status": "new",
@@ -25551,12 +25569,14 @@
       "qids": []
     },
     "regulate": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-30",
+      "qids": [
+        113
+      ]
     },
     "regulation": {
       "status": "new",
@@ -26194,12 +26214,14 @@
       "qids": []
     },
     "restrict": {
-      "status": "new",
-      "asked": 0,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 1,
+      "correct": 1,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        108
+      ]
     },
     "restriction": {
       "status": "new",
@@ -26242,12 +26264,14 @@
       "qids": []
     },
     "retain": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-30",
+      "qids": [
+        109
+      ]
     },
     "retaliate": {
       "status": "new",
@@ -26306,12 +26330,14 @@
       "qids": []
     },
     "reveal": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-30",
+      "qids": [
+        110
+      ]
     },
     "revealed": {
       "status": "new",
@@ -32169,12 +32195,14 @@
       "qids": []
     },
     "undermine": {
-      "status": "new",
-      "asked": 0,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 1,
+      "correct": 1,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        111
+      ]
     },
     "underneath": {
       "status": "new",
@@ -33324,12 +33352,14 @@
       "qids": []
     },
     "welfare": {
-      "status": "new",
-      "asked": 0,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 1,
+      "correct": 1,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        120
+      ]
     },
     "well-being": {
       "status": "new",
@@ -33977,6 +34007,44 @@
     },
     {
       "id": 8,
+      "status": "closed",
+      "qids": [
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "words": [
+        "obtain",
+        "perceive",
+        "restrict",
+        "retain",
+        "reveal",
+        "undermine",
+        "pursue",
+        "regulate",
+        "abandon",
+        "contradict",
+        "accommodate",
+        "accountability",
+        "integrity",
+        "bureaucracy",
+        "welfare"
+      ]
+    },
+    {
+      "id": 9,
       "status": "open",
       "qids": [],
       "words": []
@@ -35707,6 +35775,246 @@
       "correct": false,
       "batch": 7,
       "at": "2026-12-29"
+    },
+    {
+      "qid": 106,
+      "word": "obtain",
+      "stem": "You must ______ permission before entering the site.",
+      "options": {
+        "A": "abolish",
+        "B": "impose",
+        "C": "obtain",
+        "D": "neglect"
+      },
+      "answer": "C",
+      "chosen": "B",
+      "correct": false,
+      "batch": 8,
+      "at": "2026-12-30"
+    },
+    {
+      "qid": 107,
+      "word": "perceive",
+      "stem": "Children often ______ the world differently from adults.",
+      "options": {
+        "A": "abolish",
+        "B": "impose",
+        "C": "neglect",
+        "D": "perceive"
+      },
+      "answer": "D",
+      "chosen": "B",
+      "correct": false,
+      "batch": 8,
+      "at": "2026-12-30"
+    },
+    {
+      "qid": 108,
+      "word": "restrict",
+      "stem": "The new policy will ______ the number of cars allowed downtown.",
+      "options": {
+        "A": "abolish",
+        "B": "impose",
+        "C": "restrict",
+        "D": "neglect"
+      },
+      "answer": "C",
+      "chosen": "C",
+      "correct": true,
+      "batch": 8,
+      "at": "2026-12-30"
+    },
+    {
+      "qid": 109,
+      "word": "retain",
+      "stem": "The company struggles to ______ experienced staff.",
+      "options": {
+        "A": "abolish",
+        "B": "impose",
+        "C": "restrict",
+        "D": "retain"
+      },
+      "answer": "D",
+      "chosen": "C",
+      "correct": false,
+      "batch": 8,
+      "at": "2026-12-30"
+    },
+    {
+      "qid": 110,
+      "word": "reveal",
+      "stem": "The report may ______ details that were previously hidden.",
+      "options": {
+        "A": "abolish",
+        "B": "reveal",
+        "C": "impose",
+        "D": "restrict"
+      },
+      "answer": "B",
+      "chosen": "A",
+      "correct": false,
+      "batch": 8,
+      "at": "2026-12-30"
+    },
+    {
+      "qid": 111,
+      "word": "undermine",
+      "stem": "Constant criticism can ______ a child's confidence.",
+      "options": {
+        "A": "abolish",
+        "B": "impose",
+        "C": "undermine",
+        "D": "restrict"
+      },
+      "answer": "C",
+      "chosen": "C",
+      "correct": true,
+      "batch": 8,
+      "at": "2026-12-30"
+    },
+    {
+      "qid": 112,
+      "word": "pursue",
+      "stem": "She decided to ______ a career in law.",
+      "options": {
+        "A": "abolish",
+        "B": "impose",
+        "C": "restrict",
+        "D": "pursue"
+      },
+      "answer": "D",
+      "chosen": "A",
+      "correct": false,
+      "batch": 8,
+      "at": "2026-12-30"
+    },
+    {
+      "qid": 113,
+      "word": "regulate",
+      "stem": "New laws were passed to ______ the banking industry.",
+      "options": {
+        "A": "abolish",
+        "B": "impose",
+        "C": "regulate",
+        "D": "neglect"
+      },
+      "answer": "C",
+      "chosen": "A",
+      "correct": false,
+      "batch": 8,
+      "at": "2026-12-30"
+    },
+    {
+      "qid": 114,
+      "word": "abandon",
+      "stem": "They had to ______ the car when the road flooded.",
+      "options": {
+        "A": "abolish",
+        "B": "abandon",
+        "C": "impose",
+        "D": "regulate"
+      },
+      "answer": "B",
+      "chosen": "B",
+      "correct": true,
+      "batch": 8,
+      "at": "2026-12-30"
+    },
+    {
+      "qid": 115,
+      "word": "contradict",
+      "stem": "The new data seem to ______ the earlier findings.",
+      "options": {
+        "A": "abolish",
+        "B": "impose",
+        "C": "regulate",
+        "D": "contradict"
+      },
+      "answer": "D",
+      "chosen": "B",
+      "correct": false,
+      "batch": 8,
+      "at": "2026-12-30"
+    },
+    {
+      "qid": 116,
+      "word": "accommodate",
+      "stem": "The hotel can ______ up to 500 guests.",
+      "options": {
+        "A": "abolish",
+        "B": "impose",
+        "C": "accommodate",
+        "D": "neglect"
+      },
+      "answer": "C",
+      "chosen": "C",
+      "correct": true,
+      "batch": 8,
+      "at": "2026-12-30"
+    },
+    {
+      "qid": 117,
+      "word": "accountability",
+      "stem": "Voters demanded greater ______ from their local officials.",
+      "options": {
+        "A": "penalty",
+        "B": "surplus",
+        "C": "deficit",
+        "D": "accountability"
+      },
+      "answer": "D",
+      "chosen": "B",
+      "correct": false,
+      "batch": 8,
+      "at": "2026-12-30"
+    },
+    {
+      "qid": 118,
+      "word": "integrity",
+      "stem": "The scientist's ______ was questioned after the error was found.",
+      "options": {
+        "A": "surplus",
+        "B": "deficit",
+        "C": "integrity",
+        "D": "penalty"
+      },
+      "answer": "C",
+      "chosen": "B",
+      "correct": false,
+      "batch": 8,
+      "at": "2026-12-30"
+    },
+    {
+      "qid": 119,
+      "word": "bureaucracy",
+      "stem": "Too much ______ slows down every decision in the ministry.",
+      "options": {
+        "A": "surplus",
+        "B": "bureaucracy",
+        "C": "deficit",
+        "D": "penalty"
+      },
+      "answer": "B",
+      "chosen": "B",
+      "correct": true,
+      "batch": 8,
+      "at": "2026-12-30"
+    },
+    {
+      "qid": 120,
+      "word": "welfare",
+      "stem": "The new policy aims to improve the ______ of low-income families.",
+      "options": {
+        "A": "welfare",
+        "B": "surplus",
+        "C": "deficit",
+        "D": "penalty"
+      },
+      "answer": "A",
+      "chosen": "A",
+      "correct": true,
+      "batch": 8,
+      "at": "2026-12-30"
     }
   ]
 }
