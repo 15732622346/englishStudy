@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T10:00:00+08:00",
+  "updated_at": "2026-12-30T18:00:00+08:00",
   "config": {
     "batch_size_words": 15,
-    "current_batch": 10
+    "current_batch": 11
   },
   "words": {
     "abandon": {
@@ -373,12 +373,14 @@
       "qids": []
     },
     "acquire": {
-      "status": "new",
-      "asked": 0,
+      "status": "studied",
+      "asked": 1,
       "correct": 0,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        143
+      ]
     },
     "acquisition": {
       "status": "new",
@@ -445,12 +447,14 @@
       "qids": []
     },
     "adapt": {
-      "status": "new",
-      "asked": 0,
+      "status": "studied",
+      "asked": 1,
       "correct": 0,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        136
+      ]
     },
     "adaptable": {
       "status": "new",
@@ -617,12 +621,14 @@
       "qids": []
     },
     "adopt": {
-      "status": "new",
-      "asked": 0,
+      "status": "studied",
+      "asked": 1,
       "correct": 0,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        144
+      ]
     },
     "adorable": {
       "status": "wrong",
@@ -1646,12 +1652,14 @@
       "qids": []
     },
     "apparent": {
-      "status": "new",
-      "asked": 0,
+      "status": "studied",
+      "asked": 1,
       "correct": 0,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        137
+      ]
     },
     "appealing": {
       "status": "new",
@@ -2176,12 +2184,14 @@
       "qids": []
     },
     "assist": {
-      "status": "new",
-      "asked": 0,
+      "status": "studied",
+      "asked": 1,
       "correct": 0,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        141
+      ]
     },
     "associate": {
       "status": "new",
@@ -5932,12 +5942,14 @@
       "qids": []
     },
     "compare": {
-      "status": "new",
-      "asked": 0,
+      "status": "studied",
+      "asked": 1,
       "correct": 0,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        150
+      ]
     },
     "compass": {
       "status": "new",
@@ -33848,76 +33860,94 @@
       ]
     },
     "appeal": {
-      "status": "new",
-      "asked": 0,
+      "status": "studied",
+      "asked": 1,
       "correct": 0,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        138
+      ]
     },
     "appropriate": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-30",
+      "qids": [
+        139
+      ]
     },
     "arise": {
-      "status": "new",
-      "asked": 0,
+      "status": "studied",
+      "asked": 1,
       "correct": 0,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        140
+      ]
     },
     "achieve": {
-      "status": "new",
-      "asked": 0,
+      "status": "studied",
+      "asked": 1,
       "correct": 0,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        142
+      ]
     },
     "affect": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-30",
+      "qids": [
+        145
+      ]
     },
     "apply": {
-      "status": "new",
-      "asked": 0,
+      "status": "studied",
+      "asked": 1,
       "correct": 0,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        146
+      ]
     },
     "attempt": {
-      "status": "new",
-      "asked": 0,
+      "status": "studied",
+      "asked": 1,
       "correct": 0,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        147
+      ]
     },
     "available": {
-      "status": "new",
-      "asked": 0,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 1,
+      "correct": 1,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        148
+      ]
     },
     "avoid": {
-      "status": "new",
-      "asked": 0,
+      "status": "studied",
+      "asked": 1,
       "correct": 0,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-30",
+      "qids": [
+        149
+      ]
     },
     "concern": {
       "status": "new",
@@ -34521,6 +34551,44 @@
     },
     {
       "id": 10,
+      "status": "closed",
+      "qids": [
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150
+      ],
+      "words": [
+        "adapt",
+        "apparent",
+        "appeal",
+        "appropriate",
+        "arise",
+        "assist",
+        "achieve",
+        "acquire",
+        "adopt",
+        "affect",
+        "apply",
+        "attempt",
+        "available",
+        "avoid",
+        "compare"
+      ]
+    },
+    {
+      "id": 11,
       "status": "open",
       "qids": [],
       "words": []
@@ -36731,6 +36799,258 @@
       "correct": false,
       "batch": 9,
       "at": "2026-12-30"
+    },
+    {
+      "qid": 136,
+      "word": "adapt",
+      "stem": "Children usually ______ quickly to new surroundings.",
+      "options": {
+        "A": "abolish",
+        "B": "impose",
+        "C": "adapt",
+        "D": "neglect"
+      },
+      "answer": "C",
+      "chosen": null,
+      "correct": null,
+      "batch": 10,
+      "at": "2026-12-30",
+      "studied": true
+    },
+    {
+      "qid": 137,
+      "word": "apparent",
+      "stem": "It soon became ______ that he had no intention of leaving.",
+      "options": {
+        "A": "obsolete",
+        "B": "apparent",
+        "C": "mutual",
+        "D": "rigid"
+      },
+      "answer": "B",
+      "chosen": null,
+      "correct": null,
+      "batch": 10,
+      "at": "2026-12-30",
+      "studied": true
+    },
+    {
+      "qid": 138,
+      "word": "appeal",
+      "stem": "Flexible hours ______ to many young parents.",
+      "options": {
+        "A": "appeal",
+        "B": "abolish",
+        "C": "impose",
+        "D": "neglect"
+      },
+      "answer": "A",
+      "chosen": null,
+      "correct": null,
+      "batch": 10,
+      "at": "2026-12-30",
+      "studied": true
+    },
+    {
+      "qid": 139,
+      "word": "appropriate",
+      "stem": "Wear ______ clothing for the interview.",
+      "options": {
+        "A": "obsolete",
+        "B": "mutual",
+        "C": "rigid",
+        "D": "appropriate"
+      },
+      "answer": "D",
+      "chosen": "A",
+      "correct": false,
+      "batch": 10,
+      "at": "2026-12-30"
+    },
+    {
+      "qid": 140,
+      "word": "arise",
+      "stem": "Problems often ______ when communication breaks down.",
+      "options": {
+        "A": "arise",
+        "B": "abolish",
+        "C": "impose",
+        "D": "neglect"
+      },
+      "answer": "A",
+      "chosen": null,
+      "correct": null,
+      "batch": 10,
+      "at": "2026-12-30",
+      "studied": true
+    },
+    {
+      "qid": 141,
+      "word": "assist",
+      "stem": "Volunteers ______ the staff with basic tasks.",
+      "options": {
+        "A": "abolish",
+        "B": "impose",
+        "C": "assist",
+        "D": "neglect"
+      },
+      "answer": "C",
+      "chosen": null,
+      "correct": null,
+      "batch": 10,
+      "at": "2026-12-30",
+      "studied": true
+    },
+    {
+      "qid": 142,
+      "word": "achieve",
+      "stem": "She worked hard to ______ her goals.",
+      "options": {
+        "A": "abolish",
+        "B": "achieve",
+        "C": "impose",
+        "D": "neglect"
+      },
+      "answer": "B",
+      "chosen": null,
+      "correct": null,
+      "batch": 10,
+      "at": "2026-12-30",
+      "studied": true
+    },
+    {
+      "qid": 143,
+      "word": "acquire",
+      "stem": "Children ______ language by listening to the adults around them.",
+      "options": {
+        "A": "acquire",
+        "B": "abolish",
+        "C": "impose",
+        "D": "neglect"
+      },
+      "answer": "A",
+      "chosen": null,
+      "correct": null,
+      "batch": 10,
+      "at": "2026-12-30",
+      "studied": true
+    },
+    {
+      "qid": 144,
+      "word": "adopt",
+      "stem": "The council voted to ______ the new recycling scheme.",
+      "options": {
+        "A": "abolish",
+        "B": "impose",
+        "C": "neglect",
+        "D": "adopt"
+      },
+      "answer": "D",
+      "chosen": null,
+      "correct": null,
+      "batch": 10,
+      "at": "2026-12-30",
+      "studied": true
+    },
+    {
+      "qid": 145,
+      "word": "affect",
+      "stem": "Lack of sleep can ______ your memory.",
+      "options": {
+        "A": "affect",
+        "B": "abolish",
+        "C": "impose",
+        "D": "neglect"
+      },
+      "answer": "A",
+      "chosen": "B",
+      "correct": false,
+      "batch": 10,
+      "at": "2026-12-30"
+    },
+    {
+      "qid": 146,
+      "word": "apply",
+      "stem": "You need to ______ for a visa at least a month in advance.",
+      "options": {
+        "A": "apply",
+        "B": "abolish",
+        "C": "impose",
+        "D": "neglect"
+      },
+      "answer": "A",
+      "chosen": null,
+      "correct": null,
+      "batch": 10,
+      "at": "2026-12-30",
+      "studied": true
+    },
+    {
+      "qid": 147,
+      "word": "attempt",
+      "stem": "He made no ______ to hide his disappointment.",
+      "options": {
+        "A": "attempt",
+        "B": "surplus",
+        "C": "deficit",
+        "D": "penalty"
+      },
+      "answer": "A",
+      "chosen": null,
+      "correct": null,
+      "batch": 10,
+      "at": "2026-12-30",
+      "studied": true
+    },
+    {
+      "qid": 148,
+      "word": "available",
+      "stem": "Tickets are still ______ for tonight's show.",
+      "options": {
+        "A": "available",
+        "B": "obsolete",
+        "C": "mutual",
+        "D": "rigid"
+      },
+      "answer": "A",
+      "chosen": "A",
+      "correct": true,
+      "batch": 10,
+      "at": "2026-12-30"
+    },
+    {
+      "qid": 149,
+      "word": "avoid",
+      "stem": "Try to ______ heavy meals before the flight.",
+      "options": {
+        "A": "avoid",
+        "B": "abolish",
+        "C": "impose",
+        "D": "neglect"
+      },
+      "answer": "A",
+      "chosen": null,
+      "correct": null,
+      "batch": 10,
+      "at": "2026-12-30",
+      "studied": true
+    },
+    {
+      "qid": 150,
+      "word": "compare",
+      "stem": "It is unfair to ______ the two writers.",
+      "options": {
+        "A": "compare",
+        "B": "abolish",
+        "C": "impose",
+        "D": "neglect"
+      },
+      "answer": "A",
+      "chosen": null,
+      "correct": null,
+      "batch": 10,
+      "at": "2026-12-30",
+      "studied": true
     }
   ]
 }
