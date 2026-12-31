@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T19:00:00+08:00",
+  "updated_at": "2026-12-31T10:00:00+08:00",
   "config": {
     "batch_size_words": 15,
-    "current_batch": 12
+    "current_batch": 13
   },
   "words": {
     "abandon": {
@@ -11507,12 +11507,14 @@
       "qids": []
     },
     "established": {
-      "status": "new",
-      "asked": 0,
+      "status": "studied",
+      "asked": 1,
       "correct": 0,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-31",
+      "qids": [
+        167
+      ]
     },
     "establishment": {
       "status": "new",
@@ -11539,12 +11541,14 @@
       "qids": []
     },
     "estimate": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-31",
+      "qids": [
+        168
+      ]
     },
     "estimated": {
       "status": "new",
@@ -11718,12 +11722,14 @@
       "qids": []
     },
     "examine": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-31",
+      "qids": [
+        169
+      ]
     },
     "examined": {
       "status": "new",
@@ -16595,12 +16601,14 @@
       "qids": []
     },
     "indicate": {
-      "status": "new",
-      "asked": 0,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 1,
+      "correct": 1,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-31",
+      "qids": [
+        174
+      ]
     },
     "indicating": {
       "status": "new",
@@ -34014,28 +34022,34 @@
       "qids": []
     },
     "ensure": {
-      "status": "new",
-      "asked": 0,
+      "status": "studied",
+      "asked": 1,
       "correct": 0,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-31",
+      "qids": [
+        166
+      ]
     },
     "explain": {
-      "status": "new",
-      "asked": 0,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 1,
+      "correct": 1,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-31",
+      "qids": [
+        170
+      ]
     },
     "express": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-31",
+      "qids": [
+        171
+      ]
     },
     "identify": {
       "status": "studied",
@@ -34058,28 +34072,34 @@
       ]
     },
     "include": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-31",
+      "qids": [
+        172
+      ]
     },
     "increase": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-31",
+      "qids": [
+        173
+      ]
     },
     "influence": {
-      "status": "new",
-      "asked": 0,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 1,
+      "correct": 1,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-31",
+      "qids": [
+        175
+      ]
     },
     "maintain": {
       "status": "studied",
@@ -34178,12 +34198,14 @@
       ]
     },
     "require": {
-      "status": "new",
-      "asked": 0,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 1,
+      "correct": 1,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-31",
+      "qids": [
+        176
+      ]
     },
     "respond": {
       "status": "studied",
@@ -34196,36 +34218,44 @@
       ]
     },
     "suggest": {
-      "status": "new",
-      "asked": 0,
-      "correct": 0,
+      "status": "mastered",
+      "asked": 1,
+      "correct": 1,
       "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "last_seen": "2026-12-31",
+      "qids": [
+        177
+      ]
     },
     "support": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-31",
+      "qids": [
+        178
+      ]
     },
     "suppose": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-31",
+      "qids": [
+        179
+      ]
     },
     "treat": {
-      "status": "new",
-      "asked": 0,
+      "status": "wrong",
+      "asked": 1,
       "correct": 0,
-      "wrong": 0,
-      "last_seen": null,
-      "qids": []
+      "wrong": 1,
+      "last_seen": "2026-12-31",
+      "qids": [
+        180
+      ]
     },
     "understand": {
       "status": "new",
@@ -34657,6 +34687,44 @@
     },
     {
       "id": 12,
+      "status": "closed",
+      "qids": [
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180
+      ],
+      "words": [
+        "ensure",
+        "established",
+        "estimate",
+        "examine",
+        "explain",
+        "express",
+        "include",
+        "increase",
+        "indicate",
+        "influence",
+        "require",
+        "suggest",
+        "support",
+        "suppose",
+        "treat"
+      ]
+    },
+    {
+      "id": 13,
       "status": "open",
       "qids": [],
       "words": []
@@ -37329,6 +37397,248 @@
       "at": "2026-12-30",
       "meaning": "改善、提高",
       "collocation": "名词 improvement"
+    },
+    {
+      "qid": 166,
+      "word": "ensure",
+      "stem": "Please ______ that all the windows are closed before you leave.",
+      "options": {
+        "A": "abolish",
+        "B": "impose",
+        "C": "ensure",
+        "D": "neglect"
+      },
+      "answer": "C",
+      "chosen": null,
+      "correct": null,
+      "batch": 12,
+      "at": "2026-12-31",
+      "studied": true
+    },
+    {
+      "qid": 167,
+      "word": "established",
+      "stem": "The company was ______ in 1998.",
+      "options": {
+        "A": "abolished",
+        "B": "imposed",
+        "C": "neglected",
+        "D": "established"
+      },
+      "answer": "D",
+      "chosen": null,
+      "correct": null,
+      "batch": 12,
+      "at": "2026-12-31",
+      "studied": true
+    },
+    {
+      "qid": 168,
+      "word": "estimate",
+      "stem": "Experts ______ the cost at around two million dollars.",
+      "options": {
+        "A": "estimate",
+        "B": "abolish",
+        "C": "impose",
+        "D": "neglect"
+      },
+      "answer": "A",
+      "chosen": "B",
+      "correct": false,
+      "batch": 12,
+      "at": "2026-12-31"
+    },
+    {
+      "qid": 169,
+      "word": "examine",
+      "stem": "The committee will ______ the proposal in detail.",
+      "options": {
+        "A": "abolish",
+        "B": "impose",
+        "C": "examine",
+        "D": "neglect"
+      },
+      "answer": "C",
+      "chosen": "A",
+      "correct": false,
+      "batch": 12,
+      "at": "2026-12-31"
+    },
+    {
+      "qid": 170,
+      "word": "explain",
+      "stem": "Could you ______ how this machine works?",
+      "options": {
+        "A": "explain",
+        "B": "abolish",
+        "C": "impose",
+        "D": "neglect"
+      },
+      "answer": "A",
+      "chosen": "A",
+      "correct": true,
+      "batch": 12,
+      "at": "2026-12-31"
+    },
+    {
+      "qid": 171,
+      "word": "express",
+      "stem": "Words cannot ______ how grateful I am.",
+      "options": {
+        "A": "express",
+        "B": "abolish",
+        "C": "impose",
+        "D": "neglect"
+      },
+      "answer": "A",
+      "chosen": "B",
+      "correct": false,
+      "batch": 12,
+      "at": "2026-12-31"
+    },
+    {
+      "qid": 172,
+      "word": "include",
+      "stem": "Prices ______ breakfast and free Wi-Fi.",
+      "options": {
+        "A": "abolish",
+        "B": "impose",
+        "C": "neglect",
+        "D": "include"
+      },
+      "answer": "D",
+      "chosen": "C",
+      "correct": false,
+      "batch": 12,
+      "at": "2026-12-31"
+    },
+    {
+      "qid": 173,
+      "word": "increase",
+      "stem": "The council plans to ______ spending on public transport.",
+      "options": {
+        "A": "increase",
+        "B": "abolish",
+        "C": "impose",
+        "D": "neglect"
+      },
+      "answer": "A",
+      "chosen": "C",
+      "correct": false,
+      "batch": 12,
+      "at": "2026-12-31"
+    },
+    {
+      "qid": 174,
+      "word": "indicate",
+      "stem": "The results ______ that the treatment is working.",
+      "options": {
+        "A": "indicate",
+        "B": "abolish",
+        "C": "impose",
+        "D": "neglect"
+      },
+      "answer": "A",
+      "chosen": "A",
+      "correct": true,
+      "batch": 12,
+      "at": "2026-12-31"
+    },
+    {
+      "qid": 175,
+      "word": "influence",
+      "stem": "Peer pressure can strongly ______ teenage behaviour.",
+      "options": {
+        "A": "influence",
+        "B": "abolish",
+        "C": "impose",
+        "D": "neglect"
+      },
+      "answer": "A",
+      "chosen": "A",
+      "correct": true,
+      "batch": 12,
+      "at": "2026-12-31"
+    },
+    {
+      "qid": 176,
+      "word": "require",
+      "stem": "The job may ______ you to travel abroad.",
+      "options": {
+        "A": "require",
+        "B": "abolish",
+        "C": "impose",
+        "D": "neglect"
+      },
+      "answer": "A",
+      "chosen": "A",
+      "correct": true,
+      "batch": 12,
+      "at": "2026-12-31"
+    },
+    {
+      "qid": 177,
+      "word": "suggest",
+      "stem": "Doctors ______ taking a short break after long shifts.",
+      "options": {
+        "A": "suggest",
+        "B": "abolish",
+        "C": "impose",
+        "D": "neglect"
+      },
+      "answer": "A",
+      "chosen": "A",
+      "correct": true,
+      "batch": 12,
+      "at": "2026-12-31"
+    },
+    {
+      "qid": 178,
+      "word": "support",
+      "stem": "The evidence does not ______ his claim.",
+      "options": {
+        "A": "abolish",
+        "B": "impose",
+        "C": "neglect",
+        "D": "support"
+      },
+      "answer": "D",
+      "chosen": "A",
+      "correct": false,
+      "batch": 12,
+      "at": "2026-12-31"
+    },
+    {
+      "qid": 179,
+      "word": "suppose",
+      "stem": "I ______ you have already heard the news.",
+      "options": {
+        "A": "suppose",
+        "B": "abolish",
+        "C": "impose",
+        "D": "neglect"
+      },
+      "answer": "A",
+      "chosen": "C",
+      "correct": false,
+      "batch": 12,
+      "at": "2026-12-31"
+    },
+    {
+      "qid": 180,
+      "word": "treat",
+      "stem": "Doctors here ______ minor injuries themselves.",
+      "options": {
+        "A": "treat",
+        "B": "abolish",
+        "C": "impose",
+        "D": "neglect"
+      },
+      "answer": "A",
+      "chosen": "C",
+      "correct": false,
+      "batch": 12,
+      "at": "2026-12-31"
     }
   ]
 }
